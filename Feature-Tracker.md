@@ -15,6 +15,7 @@
 :white_check_mark:  telnet  
 :white_check_mark:  vlan  
 :white_check_mark:  In place upgrade  
+:white_check_mark: Restore Default Configuration  
 :ballot_box_with_check:  snmp  
 :ballot_box_with_check: DNS multicast (avahi)  
 :ballot_box_with_check: OpenVPN server and client  
@@ -23,5 +24,4 @@
 :ballot_box_with_check: qos (No L7 filters)  
 :ballot_box_with_check: Bandwidth limiter  
 :ballot_box_with_check: Device List (slow to load)  
-:black_square_button: Restore Default Configuration  
 :black_square_button: IP Traffic Statistics (cstats)

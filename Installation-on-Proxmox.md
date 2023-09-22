@@ -1,0 +1,145 @@
+### Before following this guide you'll need to have installed Proxmox and setup the bridges you wish to use for your Wan and Lan connections.
+
+Click on `Create VM`  
+
+Give you VM a name
+
+![vm1](https://github.com/tomato64/wiki/assets/2523667/499fa1bc-8495-4ddc-88d1-b39b7e056749)
+<br>
+<br>
+<br>
+Select `Do not use any media`
+
+![vm2](https://github.com/tomato64/wiki/assets/2523667/0a33d62d-e211-4b2b-abdf-8cacb335e6f8)
+<br>
+<br>
+<br>
+Change `BIOS:` to `OVMF (UEFI)`  
+Select location for `EFI Storage`  
+Unselect `Pre-Enroll keys:`
+
+![vm3](https://github.com/tomato64/wiki/assets/2523667/5b335a7a-7a60-442a-a32c-f0fd52df2169)
+<br>
+<br>
+<br>
+Click `Next` on the `Disk` tab.
+
+![vm4](https://github.com/tomato64/wiki/assets/2523667/be48e25f-1b57-4cca-8da2-027d5a29f739)
+<br>
+<br>
+<br>
+Give the VM the desired amount of Cores.
+
+![vm5](https://github.com/tomato64/wiki/assets/2523667/a26f6578-8bfc-4ee7-b07b-ab6fb7c6807a)
+<br>
+<br>
+<br>
+Give the VM the desired amout of Memory.
+
+![vm6](https://github.com/tomato64/wiki/assets/2523667/2aba794b-f81a-428d-b91c-c4f38aa8bbd4)
+<br>
+<br>
+<br>
+Select the `Bridge` for the Wan connection.  
+Unselect the `Firewall` option.
+
+![vm7](https://github.com/tomato64/wiki/assets/2523667/6fe754e6-cba7-465d-897f-b3ef214778f0)
+<br>
+<br>
+<br>
+Click Finish
+
+![vm8](https://github.com/tomato64/wiki/assets/2523667/88488418-b03e-4c9f-b927-a33a8c19a33d)
+<br>
+<br>
+<br>
+
+Navigate to `100 (tomato64)` -> `Hardware`  
+Click on `Hard Disk (scsi0)` and click `Detach` then `Yes`  
+Click on `Unused Disk0` and click `Remove` then `Yes`
+
+![vm9](https://github.com/tomato64/wiki/assets/2523667/c22b3f25-dbb6-4630-8cb2-7896351b5888)
+<br>
+<br>
+<br>
+
+Click on `Add` -> `Network Device`  
+Select the `Bridge` for the Lan connection.  
+Unselect the `Firewall` option then `Add`.
+
+![vm10](https://github.com/tomato64/wiki/assets/2523667/b67d4ce4-a296-4dc7-a1b5-09b52e0cd047)
+<br>
+<br>
+<br>
+
+Navigate to your proxmox `Shell`
+
+![vm11](https://github.com/tomato64/wiki/assets/2523667/04890059-8e7f-450d-aa31-842d428dbc44)
+<br>
+<br>
+<br>
+
+Run the following command to 
+* install unzip.  
+* Download the latest tomato64 image with the correct url.  
+* Unzip the image.  
+* Import the image to our vm.
+
+```
+apt update
+apt install unzip
+wget https://tomato64.org/x86_64/.../tomato64.zip
+unzip tomato64.zip
+qm importdisk 100 tomato64.img local-zfs (substitute local-zfs with your appropriate storage)
+```
+
+Navigate to `100 (tomato64)` -> `Hardware`
+
+![vm12](https://github.com/tomato64/wiki/assets/2523667/4f7ce1bd-26d7-4d2a-9fcb-0e901af6b148)
+<br>
+<br>
+<br>
+
+Double Click on `Unused Disk 0` then `Add`
+
+![vm18](https://github.com/tomato64/wiki/assets/2523667/07a1358f-ab6d-4e5c-a6be-2f0fb33a29f2)
+<br>
+<br>
+<br>
+
+Click on `Disk Action` -> Resize.  
+Enter the desired amount to increase the disk size, then click `Resize Disk`
+
+![vm16](https://github.com/tomato64/wiki/assets/2523667/c8c119a6-4203-44fa-94eb-4b0a65817b06)
+<br>
+<br>
+<br>
+
+Navigate to `100 (tomato64)` -> `Options`
+
+![vm13](https://github.com/tomato64/wiki/assets/2523667/b7007941-6ab5-421a-8a6e-ebdb8c4da8f0)
+<br>
+<br>
+<br>
+
+Double Click on `Start at boot`, check `Start at boot`, then `OK`
+
+![vm14](https://github.com/tomato64/wiki/assets/2523667/3809035f-3460-4c5c-ae8b-15392d931f60)
+<br>
+<br>
+<br>
+
+Double Click on `Boot Order`  
+Drag `scsi0` to the top and enable it, and disable all other devices.
+
+![vm15](https://github.com/tomato64/wiki/assets/2523667/67904a3d-d1aa-40aa-99da-eaa2699e1870)
+<br>
+<br>
+<br>
+
+Double Click on `QEMU Guest Agent`  
+Check `Check QEMU Guest Agent` then `OK`
+
+![vm17](https://github.com/tomato64/wiki/assets/2523667/705d6404-8e14-477b-b7a3-5e6ebc7493be)
+
+You can now start the VM.

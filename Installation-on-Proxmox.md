@@ -95,7 +95,7 @@ qm importdisk 100 tomato64.img local-zfs (substitute local-zfs with your appropr
 
 Navigate to `100 (tomato64)` -> `Hardware`
 
-![vm12](https://github.com/tomato64/wiki/assets/2523667/4f7ce1bd-26d7-4d2a-9fcb-0e901af6b148)
+![247437633-4f7ce1bd-26d7-4d2a-9fcb-0e901af6b148](https://github.com/tomato64/tomato64/assets/2523667/8219505d-b5c7-494b-bb73-7da04549757a)
 <br>
 <br>
 <br>

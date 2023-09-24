@@ -30,20 +30,20 @@ Click `Next` on the `Disk` tab.
 <br>
 Give the VM the desired amount of Cores.
 
-![vm5](https://github.com/tomato64/wiki/assets/2523667/a26f6578-8bfc-4ee7-b07b-ab6fb7c6807a)
+![247396455-a26f6578-8bfc-4ee7-b07b-ab6fb7c6807a](https://github.com/tomato64/tomato64/assets/2523667/5cfa840a-1e84-4496-ae37-4db827ac1489)
 <br>
 <br>
 <br>
 Give the VM the desired amout of Memory.
 
-![vm6](https://github.com/tomato64/wiki/assets/2523667/2aba794b-f81a-428d-b91c-c4f38aa8bbd4)
+![247396629-2aba794b-f81a-428d-b91c-c4f38aa8bbd4](https://github.com/tomato64/tomato64/assets/2523667/676845c1-d12a-4e2d-803d-8c2060fe7d2f)
 <br>
 <br>
 <br>
 Select the `Bridge` for the Wan connection.  
 Unselect the `Firewall` option.
 
-![vm7](https://github.com/tomato64/wiki/assets/2523667/6fe754e6-cba7-465d-897f-b3ef214778f0)
+![247396819-6fe754e6-cba7-465d-897f-b3ef214778f0](https://github.com/tomato64/tomato64/assets/2523667/a9765e5b-c289-4171-b21c-b82f65c1f305)
 <br>
 <br>
 <br>

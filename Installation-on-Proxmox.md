@@ -49,7 +49,7 @@ Unselect the `Firewall` option.
 <br>
 Click Finish
 
-![vm8](https://github.com/tomato64/wiki/assets/2523667/88488418-b03e-4c9f-b927-a33a8c19a33d)
+![247397181-88488418-b03e-4c9f-b927-a33a8c19a33d](https://github.com/tomato64/tomato64/assets/2523667/4afb5d47-3a9a-4e74-93b2-50ff2f419497)
 <br>
 <br>
 <br>

@@ -10,7 +10,7 @@ Give you VM a name
 <br>
 Select `Do not use any media`
 
-![247395156-0a33d62d-e211-4b2b-abdf-8cacb335e6f8](https://github.com/tomato64/tomato64/assets/2523667/aa08a1e3-1905-4e51-bf5d-be7d167cc884)
+![247395156-0a33d62d-e211-4b2b-abdf-8cacb335e6f8](https://github.com/tomato64/tomato64/assets/2523667/8ebceaad-7940-4292-a561-d03a7bc1bb6a)
 <br>
 <br>
 <br>

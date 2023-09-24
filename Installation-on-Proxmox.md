@@ -18,7 +18,7 @@ Change `BIOS:` to `OVMF (UEFI)`
 Select location for `EFI Storage`  
 Unselect `Pre-Enroll keys:`
 
-![vm3](https://github.com/tomato64/wiki/assets/2523667/5b335a7a-7a60-442a-a32c-f0fd52df2169)
+![247395661-5b335a7a-7a60-442a-a32c-f0fd52df2169](https://github.com/tomato64/tomato64/assets/2523667/30bac948-aeaf-464d-9987-1d2a96c9da1f)
 <br>
 <br>
 <br>

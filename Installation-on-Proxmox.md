@@ -58,7 +58,7 @@ Navigate to `100 (tomato64)` -> `Hardware`
 Click on `Hard Disk (scsi0)` and click `Detach` then `Yes`  
 Click on `Unused Disk0` and click `Remove` then `Yes`
 
-![vm9](https://github.com/tomato64/wiki/assets/2523667/c22b3f25-dbb6-4630-8cb2-7896351b5888)
+![247398706-c22b3f25-dbb6-4630-8cb2-7896351b5888](https://github.com/tomato64/tomato64/assets/2523667/71d037ab-142b-4daa-ae66-54152c5f95c0)
 <br>
 <br>
 <br>
@@ -67,14 +67,14 @@ Click on `Add` -> `Network Device`
 Select the `Bridge` for the Lan connection.  
 Unselect the `Firewall` option then `Add`.
 
-![vm10](https://github.com/tomato64/wiki/assets/2523667/b67d4ce4-a296-4dc7-a1b5-09b52e0cd047)
+![247406785-b67d4ce4-a296-4dc7-a1b5-09b52e0cd047](https://github.com/tomato64/tomato64/assets/2523667/79e238d1-9df1-4c4d-aa9d-7fc3892db255)
 <br>
 <br>
 <br>
 
 Navigate to your proxmox `Shell`
 
-![vm11](https://github.com/tomato64/wiki/assets/2523667/04890059-8e7f-450d-aa31-842d428dbc44)
+![247412872-04890059-8e7f-450d-aa31-842d428dbc44](https://github.com/tomato64/tomato64/assets/2523667/0fce1520-e87e-47c3-9b4c-0284765675be)
 <br>
 <br>
 <br>

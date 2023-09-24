@@ -4,7 +4,7 @@ Click on `Create VM`
 
 Give you VM a name
 
-![vm1](https://github.com/tomato64/wiki/assets/2523667/499fa1bc-8495-4ddc-88d1-b39b7e056749)
+![247395031-499fa1bc-8495-4ddc-88d1-b39b7e056749](https://github.com/tomato64/tomato64/assets/2523667/6f87fcd4-fe3e-49a0-90fc-e8b4540e4bf3)
 <br>
 <br>
 <br>

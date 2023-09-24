@@ -117,14 +117,14 @@ Enter the desired amount to increase the disk size, then click `Resize Disk`
 
 Navigate to `100 (tomato64)` -> `Options`
 
-![vm13](https://github.com/tomato64/wiki/assets/2523667/b7007941-6ab5-421a-8a6e-ebdb8c4da8f0)
+![247438214-b7007941-6ab5-421a-8a6e-ebdb8c4da8f0](https://github.com/tomato64/tomato64/assets/2523667/d24af5f2-5926-4ecd-a3fa-961e79642113)
 <br>
 <br>
 <br>
 
 Double Click on `Start at boot`, check `Start at boot`, then `OK`
 
-![vm14](https://github.com/tomato64/wiki/assets/2523667/3809035f-3460-4c5c-ae8b-15392d931f60)
+![247438652-3809035f-3460-4c5c-ae8b-15392d931f60](https://github.com/tomato64/tomato64/assets/2523667/75f2827a-a6fc-40b5-b518-050a0a50dec0)
 <br>
 <br>
 <br>
@@ -132,7 +132,7 @@ Double Click on `Start at boot`, check `Start at boot`, then `OK`
 Double Click on `Boot Order`  
 Drag `scsi0` to the top and enable it, and disable all other devices.
 
-![vm15](https://github.com/tomato64/wiki/assets/2523667/67904a3d-d1aa-40aa-99da-eaa2699e1870)
+![247439355-67904a3d-d1aa-40aa-99da-eaa2699e1870](https://github.com/tomato64/tomato64/assets/2523667/a5ab4c58-9ad8-4dbb-9c1e-1dc189fdbf6b)
 <br>
 <br>
 <br>

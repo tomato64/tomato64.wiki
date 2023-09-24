@@ -102,7 +102,7 @@ Navigate to `100 (tomato64)` -> `Hardware`
 
 Double Click on `Unused Disk 0` then `Add`
 
-![vm18](https://github.com/tomato64/wiki/assets/2523667/07a1358f-ab6d-4e5c-a6be-2f0fb33a29f2)
+![247443170-07a1358f-ab6d-4e5c-a6be-2f0fb33a29f2](https://github.com/tomato64/tomato64/assets/2523667/2bf532ed-ad36-48e4-b8ab-860f118e9a17)
 <br>
 <br>
 <br>
@@ -110,7 +110,7 @@ Double Click on `Unused Disk 0` then `Add`
 Click on `Disk Action` -> Resize.  
 Enter the desired amount to increase the disk size, then click `Resize Disk`
 
-![vm16](https://github.com/tomato64/wiki/assets/2523667/c8c119a6-4203-44fa-94eb-4b0a65817b06)
+![247440327-c8c119a6-4203-44fa-94eb-4b0a65817b06](https://github.com/tomato64/tomato64/assets/2523667/ccee7d78-9dd1-46bb-ba14-28ca966d6e9c)
 <br>
 <br>
 <br>

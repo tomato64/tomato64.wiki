@@ -24,7 +24,7 @@ Unselect `Pre-Enroll keys:`
 <br>
 Click `Next` on the `Disk` tab.
 
-![vm4](https://github.com/tomato64/wiki/assets/2523667/be48e25f-1b57-4cca-8da2-027d5a29f739)
+![247396204-be48e25f-1b57-4cca-8da2-027d5a29f739](https://github.com/tomato64/tomato64/assets/2523667/feb1f728-6b6f-4312-8327-5bed138870f4)
 <br>
 <br>
 <br>

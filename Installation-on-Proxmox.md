@@ -138,7 +138,7 @@ Drag `scsi0` to the top and enable it, and disable all other devices.
 <br>
 
 Double Click on `QEMU Guest Agent`  
-Check `Check QEMU Guest Agent` then `OK`
+Check `Use QEMU Guest Agent` then `OK`
 
 ![247441498-705d6404-8e14-477b-b7a3-5e6ebc7493be](https://github.com/tomato64/tomato64/assets/2523667/ac26c140-5fc7-43d3-8200-17e3d75d1e7c)
 

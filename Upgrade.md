@@ -1,4 +1,4 @@
-* To upgrade an existing installation under Tomato64 you need to download the the **.tzst** file.
+* To upgrade an existing installation of Tomato64 you need to download the the **.tzst** file.
 <img src="https://github.com/tomato64/tomato64/assets/2523667/02391084-5213-4170-b6f9-0f3aa92455a3" alt="drawing" width="700"/>
 <br>
 <br>

@@ -7,4 +7,4 @@
 * Then upgrade as normal using this file. It contains the updated system libraries and binaries, and leaves the nvram settings and any files you've added in place.
 
 
-![upgrade2](https://github.com/tomato64/tomato64/assets/2523667/3fb51a2b-4a8c-42cb-8f09-26e91c158031 | width=100)
+[[File:https://github.com/tomato64/tomato64/assets/2523667/6cc97c80-5680-405e-9ace-fa6662b385f2|frame|none]]

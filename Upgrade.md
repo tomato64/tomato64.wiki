@@ -1,10 +1,7 @@
 * To upgrade an existing installation under Tomato64 you need to download the the **.tzst** file.
 
-
-![upgrade](https://github.com/tomato64/tomato64/assets/2523667/29c13ed4-8495-45fd-a317-2372758c0e86 | width=100)
+<img src="[drawing.jpg](https://github.com/tomato64/tomato64/assets/2523667/81ccd700-83af-45a0-9337-f9497cd08cda)" alt="drawing" width="200"/>
 
 
 * Then upgrade as normal using this file. It contains the updated system libraries and binaries, and leaves the nvram settings and any files you've added in place.
 
-
-[[File:https://github.com/tomato64/tomato64/assets/2523667/6cc97c80-5680-405e-9ace-fa6662b385f2|frame|none]]

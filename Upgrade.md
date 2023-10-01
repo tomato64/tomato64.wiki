@@ -5,5 +5,6 @@ This file contains the updated system libraries and binaries.
 <br>
 <br>
 
-* Then navigate to the "Upgrade" page
+* Then navigate to the "Upgrade" page.  
+Select the .tzst and hit
 <img src="https://github.com/tomato64/tomato64/assets/2523667/ef1606af-0b82-43a9-b2d1-7ee65adaae13" alt="drawing" width="400"/>

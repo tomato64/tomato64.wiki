@@ -55,7 +55,7 @@ Save and exit nano.​
  
 7. Use `systemctl start hostapd` to start your access point.
 
-8. Start you Tomato64 VM. By default the new "device" should be added to your br0 LAN. It will show and behave as a normal Ethernet port that you can manipulate in the Advanced > VLAN page. Tomato64 br0 will handle DHCP and DNS while Debian/Proxmox handle the AP and it's security.
+8. Start your Tomato64 VM. By default the new "device" should be added to your br0 LAN. It will show and behave as a normal Ethernet port that you can manipulate in the Advanced > VLAN page. Tomato64 br0 will handle DHCP and DNS while Debian/Proxmox handle the AP and it's security.
 
 ![1695948697097](https://github.com/tomato64/tomato64/assets/82856111/e68d6a73-7068-4b7d-9976-1948ce583773)
 

@@ -1,6 +1,6 @@
-### Before following this guide you'll need to have installed Proxmox and setup the bridges you wish to use for your Wan and Lan connections.
+**Before following this guide you'll need to have installed Proxmox and setup the bridges you wish to use for your Wan and Lan connections.**
 
-### You will also need at least 2 network interfaces to run Tomato64 as a router.
+**You will also need at least 2 network interfaces to run Tomato64 as a router.**
 
 Click on `Create VM`  
 

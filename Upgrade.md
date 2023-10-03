@@ -1,4 +1,4 @@
-# In place Upgrade
+## In place Upgrade
 
 * To upgrade an existing installation of Tomato64 you need to download the the **.tzst** file.  
 This file contains the updated system libraries and binaries.

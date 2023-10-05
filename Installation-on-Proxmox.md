@@ -1,5 +1,14 @@
 **Before following this guide you'll need to have installed Proxmox and setup the bridges you wish to use for your Wan and Lan connections.**
 
+**There are two ways you can add network interfaces to your Tomato64 VM.**
+1. You can create a bridge in Proxmox and then add 1 or more interfaces to the bridge. Then add the bridge to your Tomato64 VM.
+    * Each bridge will act as a single interface in the Tomato64 VM, so adding multiple devices essentially is creating a switch. 
+    * In this mode you will only see "Auto" when viewing Ethernet Ports State as the network device(s) are behind the bridge.
+2. You can add a network interface using hardware passthrough. Your hardware needs to support this and it needs to be enabled in the BIOS and also in your bootloader.
+    * In hardware passthrough mode the whole network interface is passed to the VM, giving it complete control and direct access.
+    * In this mode the Tomato64 will be able to correctly report the Ethernet Ports State.
+
+
 **You will also need at least 2 network interfaces to run Tomato64 as a router.**
 
 Click on `Create VM`  

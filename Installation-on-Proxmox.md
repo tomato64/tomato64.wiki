@@ -8,7 +8,7 @@
     * In hardware passthrough mode the whole network interface is passed to the VM, giving it complete control and direct access.
     * In this mode the Tomato64 VM will be able to correctly report the Ethernet Ports State.
 
-**The guide below assumes you are using bridges and as they are supported in every scenario, but you may also opt for hardware passthrough**
+**The guide below assumes you are using bridges and as they are supported in every scenario, but you may also opt for hardware passthrough.**
 
 
 **You will also need at least 2 network interfaces to run Tomato64 as a router.**

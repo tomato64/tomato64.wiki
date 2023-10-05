@@ -7,6 +7,7 @@
 2. **You can add a network interface using hardware passthrough. Your hardware needs to support this and it needs to be enabled in the BIOS and also in your bootloader.**
     * In hardware passthrough mode the whole network interface is passed to the VM, giving it complete control and direct access.
     * In this mode the Tomato64 VM will be able to correctly report the Ethernet Ports State.
+    * In this scenario only one network interface can be assigned to a "virtual" port in Tomato64. If you want more than one wired device on this network then you'll need to plug a switch into that port.
 
 **The guide below assumes you are using bridges and as they are supported in every scenario, but you may also opt for hardware passthrough.**
 

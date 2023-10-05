@@ -2,7 +2,7 @@
 
 **There are two ways you can add network interfaces to your Tomato64 VM.**
 1. **You can create a bridge in Proxmox and add 1 or more interfaces to the bridge. Then add the bridge to your Tomato64 VM.**
-    * Each bridge will act as a single interface in the Tomato64 VM, so adding multiple devices essentially is creating a switch. 
+    * Each bridge will act as a single interface in the Tomato64 VM, so adding multiple interfaces to a single bridge essentially is creating a switch. 
     * In this mode you will only see "Auto" when viewing Ethernet Ports State as the network device(s) are behind the bridge.
 2. **You can add a network interface using hardware passthrough. Your hardware needs to support this and it needs to be enabled in the BIOS and also in your bootloader.**
     * In hardware passthrough mode the whole network interface is passed to the VM, giving it complete control and direct access.

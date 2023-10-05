@@ -13,7 +13,7 @@ Select the .tzst and hit the "Upgrade" button.
   
   
 ## Image Upgrade
-If you're experiencing issue or want a more clean upgrade, you can instead in Proxmox delete your disk and create a new one with a new image. There's no need to completely destroy and create the whole VM.
+If you're experiencing an issue or want a more clean upgrade, you can instead in Proxmox delete your disk and create a new one with a new image. There's no need to completely destroy and create the whole VM.
 To do this
 1. Stop the Tomato64 VM
 2. Navigate to &lt;Your VM&gt; -> Hardware. Then detach and then delete your Hard disk. Then import the new disk and attach it as found in the Installation guide.

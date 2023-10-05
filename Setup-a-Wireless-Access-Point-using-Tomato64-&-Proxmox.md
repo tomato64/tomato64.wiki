@@ -1,7 +1,7 @@
 Tomato64 doesn't support wireless interfaces yet, but you can still use your wireless interfaces "outside" of your Tomato64 VM and bridge them with Proxmox VM bridges vmbr(no). Since Proxmox run on Debian, it's pretty easy to get this setup with the hostapd package.
 
-**If you've already created a bridge for the network on which you want your wifi, you can skip steps 3 & 4 and just put the name of that bridge in step 6.**  
-**If you've used hardware passthrough for all of your network interfaces for the network on which you want your wifi, then you'll need to follow step 3 & 4.**
+**If you've already created a bridge for the network on which you want your wifi, you can skip steps 2, 3 & 4 and just put the name of that bridge in step 6.**  
+**If you've used hardware passthrough for all of your network interfaces for the network on which you want your wifi, then you'll need to follow step 2, 3 & 4.**
 
 Step to create a AP bridged to Tomato64:
 

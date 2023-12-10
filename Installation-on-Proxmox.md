@@ -1,3 +1,5 @@
+** At this time it's recommended to use the latest nightly build.
+
 **Before following this guide you'll need to have installed Proxmox and setup the bridges you wish to use for your Wan and Lan connections.**
 
 **There are two ways you can add network interfaces to your Tomato64 VM.**

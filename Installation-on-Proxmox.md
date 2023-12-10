@@ -1,4 +1,4 @@
-**At this time it's recommended to use the latest nightly build.
+***At this time it's recommended to use the latest nightly build.***
 
 **Before following this guide you'll need to have installed Proxmox and setup the bridges you wish to use for your Wan and Lan connections.**
 

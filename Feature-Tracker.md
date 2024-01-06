@@ -16,12 +16,13 @@
 :white_check_mark:  vlan  
 :white_check_mark:  In place upgrade  
 :white_check_mark: Restore Default Configuration  
+:white_check_mark: qos (w/ nDPI filters)  
+:white_check_mark: IP Traffic Statistics (cstats)  
+:white_check_mark: Device List (slow to load)  
+:white_check_mark: Bandwidth limiter  
 :ballot_box_with_check:  snmp  
 :ballot_box_with_check: DNS multicast (avahi)  
 :ballot_box_with_check: OpenVPN server and client  
 :ballot_box_with_check: IGMP  
 :ballot_box_with_check: Udpxy  
-:ballot_box_with_check: qos (No L7 filters)  
-:ballot_box_with_check: Bandwidth limiter  
-:ballot_box_with_check: Device List (slow to load)  
-:black_square_button: IP Traffic Statistics (cstats)
+

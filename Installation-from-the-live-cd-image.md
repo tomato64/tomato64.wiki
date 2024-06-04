@@ -1,7 +1,7 @@
 You now can install Tomato64 using the live cd image. 
 
-If you are installing from USB, you can use a utility like Rufus to flash the image to you flash drive.  
-If you are installing to a virtual machine you can use the ISO file directly.
+If you are installing from USB (bare metal), use a utility like Rufus to flash the ISO image to you flash drive.  
+If you are installing to a virtual machine, use the ISO directly in your VM of choice.
 
 Once you've booted into the live environment simply run `setup-tomato64`.  
 It will ask what disk you would like to use, and whether you would like to create a separate partition for /opt.

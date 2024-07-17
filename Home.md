@@ -8,3 +8,4 @@ Welcome to the tomato64 wiki!
 * [Setup Wifi](Setup-a-Wireless-Access-Point-using-Tomato64-&-Proxmox)
 * [Factory Reset](https://github.com/tomato64/tomato64/wiki/Factory-Reset)
 * [Docker](https://github.com/tomato64/tomato64/wiki/Docker)
+* [Root Filesystem](https://github.com/tomato64/tomato64/wiki/root-filesystem-read-write-or-read%E2%80%90only)

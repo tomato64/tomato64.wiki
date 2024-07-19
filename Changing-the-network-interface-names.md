@@ -13,7 +13,7 @@ So I've added the `ifrename` utility to Tomato64 that can rename/reorder the int
 
 ### How-to
 To do this you need to create file `/rom/etc/iftab`  
-This is format ifrename expects and is pretty self explanatory. Just match the mac address to the name you want to call the interface.
+This is format ifrename expects and is pretty self explanatory.  Just match the mac address to the name you want to call the interface.
 ```
 eth0 mac A8:B8:E0:02:27:89
 eth1 mac A8:B8:E0:02:27:8A

@@ -20,3 +20,4 @@ eth1 mac A8:B8:E0:02:27:8A
 eth2 mac A8:B8:E0:02:27:8B
 eth3 mac BC:24:11:0C:B7:D2
 ```
+Then reboot

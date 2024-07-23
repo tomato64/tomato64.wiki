@@ -20,4 +20,15 @@ eth1 mac A8:B8:E0:02:27:8A
 eth2 mac A8:B8:E0:02:27:8B
 eth3 mac BC:24:11:0C:B7:D2
 ```
-Then reboot
+For vlan functionality to work properly, it's very important that the mac addresses for each interface stored in nvram match the actual interface. Since we're shuffling around the interfaces we need those nvram values to be set correctly. The surefire method I used is the following.
+```
+rm -rf /nvram/*
+fast-reboot
+```
+This will wipe the nvram completely and forces all values including mac addresses to be reset up.
+
+If you already have your router all setup, you can try this untested, but should work method
+```
+nvram set set_macs=0
+fast-reboot
+```

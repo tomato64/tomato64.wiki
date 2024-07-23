@@ -27,7 +27,7 @@ fast-reboot
 ```
 This will wipe the nvram completely and forces all values including mac addresses to be reset up.
 
-If you already have your router all setup, you can try this untested, but should work method
+If you already have your router all setup, you can try this untested but should work method.
 ```
 nvram set set_macs=0
 fast-reboot

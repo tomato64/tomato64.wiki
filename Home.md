@@ -1,6 +1,7 @@
 Welcome to the tomato64 wiki!
 
 * Install
+  * [Install/run from the live cd image](Installation-running-from-the-live-cd-image)
   * [Install from the live cd image](Installation-from-the-live-cd-image)
   * [Install on Proxmox](Installation-on-Proxmox)
     * [notes for running in a VM](https://github.com/tomato64/tomato64/wiki/Notes-for-running-in-a-VM-(Forbidden-Router))

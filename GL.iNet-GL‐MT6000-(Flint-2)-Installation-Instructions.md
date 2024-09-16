@@ -1,5 +1,7 @@
 Tomato64 for the GL.iNet GL-MT6000 can be installed from the OEM recovery web interface. 
 
+### Installation Instructions
+
 Follow these instruction taken from the OpenWrt wiki page with some modifications.
 
 1. Configure your computer ethernet interface with a static IP address of 192.168.1.2.
@@ -15,7 +17,7 @@ Follow these instruction taken from the OpenWrt wiki page with some modification
 For some reason my images don't always confirm the flash is complete and automatically reboot. Either because they are so large or there's something else I need to do when creating the images. You can see what's going on with the serial console, but that requires soldering on headers to gain access.  
 On my device I timed that it took almost 2 minutes for the flash to complete, so 2.5 minutes should be time enough, but you could wait a little longer just to be sure.  You shouldn't be too worried if you stop the flash before it's completed or lose power, you can boot again into the OEM recovery web interface and begin again.
 
-
+### Images
 <img src="https://github.com/user-attachments/assets/87ed17d5-df0c-4292-b065-af3d5cc834b9" width="700">
 
-Make sure to plug into the 1G lan ports
+**Make sure to plug into the 1G lan ports when performing the installation**

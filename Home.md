@@ -1,10 +1,13 @@
 Welcome to the tomato64 wiki!
 
-* Install
-  * [Install/run from the live cd image](Installation-running-from-the-live-cd-image)
-  * [Install on Proxmox](Installation-on-Proxmox)
-    * [notes for running in a VM](https://github.com/tomato64/tomato64/wiki/Notes-for-running-in-a-VM-(Forbidden-Router))
-  * [Install to Bootable Flash Drive](https://github.com/tomato64/tomato64/wiki/Installation-to-Bootable-Flash-Drive)
+* Installation
+  * x86_64
+    * [Install/run from the live cd image](Installation-running-from-the-live-cd-image)
+    * [Install on Proxmox](Installation-on-Proxmox)
+      * [notes for running in a VM](https://github.com/tomato64/tomato64/wiki/Notes-for-running-in-a-VM-(Forbidden-Router))
+    * [Install to Bootable Flash Drive](https://github.com/tomato64/tomato64/wiki/Installation-to-Bootable-Flash-Drive)
+  * GL.iNet GL-MT6000
+    * [Install from OEM Recovery Web Interface](https://github.com/tomato64/tomato64/wiki/GL.iNet-GL%E2%80%90MT6000-(Flint-2)-Installation-Instructions)
 * [Upgrade](Upgrade)
 * [Setup Wifi](Setup-a-Wireless-Access-Point-using-Tomato64-&-Proxmox)
 * [Factory Reset](https://github.com/tomato64/tomato64/wiki/Factory-Reset)

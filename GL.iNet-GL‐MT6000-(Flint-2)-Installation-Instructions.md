@@ -18,6 +18,16 @@ For some reason my images don't always confirm the flash is complete and automat
 On my device I timed that it took almost 2 minutes for the flash to complete, so 2.5 minutes should be time enough, but you could wait a little longer just to be sure.  You shouldn't be too worried if you stop the flash before it's completed or lose power, you can boot again into the OEM recovery web interface and begin again.
 
 ### Images
+<img src="https://github.com/user-attachments/assets/cdee58f0-eab3-43b9-9e4f-e3e06907c621" width="700">
+
 <img src="https://github.com/user-attachments/assets/87ed17d5-df0c-4292-b065-af3d5cc834b9" width="700">
 
 **Make sure to plug into the 1G lan ports when performing the installation**
+
+<img src="https://github.com/user-attachments/assets/399238d5-bf8f-4627-8822-fc929e39c679" width="700">
+
+**Wait 2.5 minutes from seeing this screen before you unplug and re-plug the router.**
+
+<img src="https://github.com/user-attachments/assets/a52920f2-2583-4680-8c87-c6eefab369cb">
+
+**This is what the serial console looks like.**

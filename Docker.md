@@ -8,7 +8,6 @@ dockerd --data-root="/opt/var/lib/docker" &
 After that the docker should work to start creating containers.
 <br>
 <br>
-<br>
 One docker container example you can try is openspeedtest.
 ```
 docker run --restart=unless-stopped --name openspeedtest -d -p 3000:3000 -p 3001:3001 openspeedtest/latest

@@ -4,4 +4,4 @@ By default eth0 is the wan port and eth[1-8] are all lan ports attach to br0. Th
 
 These are harmless, but to prevent them from showing up, navigate to `Advanced -> VLAN` and uncheck to remove any of the interfaces from any of the bridges that do not exist in your system, and save.
 
-![advanced-vlan](https://github.com/user-attachments/assets/a6385e98-4682-461b-bbf7-35dc062317cd)
+![advanced-vlan](https://github.com/user-attachments/assets/f55f227e-5cac-45e3-93fb-848a4d044d97)

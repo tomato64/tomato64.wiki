@@ -5,3 +5,9 @@ By default eth0 is the wan port and eth[1-8] are all lan ports attach to br0. Th
 These are harmless, but to prevent them from showing up, navigate to `Advanced -> VLAN` and uncheck to remove any of the interfaces from any of the bridges that do not exist in your system, and save.
 
 ![advanced-vlan](https://github.com/user-attachments/assets/f55f227e-5cac-45e3-93fb-848a4d044d97)
+
+## Change Lan IP from the cli
+If after install you want to change the LAN IP and don't have GUI access or want to do it from the CLI you can run the following  
+`nvram set "lan_ipaddr=192.168.2.1"`
+
+Changing the IP address to be whatever you want.

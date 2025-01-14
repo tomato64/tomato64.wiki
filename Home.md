@@ -7,6 +7,7 @@ Welcome to the tomato64 wiki!
       * [Notes for running in a VM](https://github.com/tomato64/tomato64/wiki/Notes-for-running-in-a-VM-(Forbidden-Router))
       * [Notes for using vlans](https://github.com/tomato64/tomato64/wiki/Notes-for-using-vlans)
     * [Install to Bootable Flash Drive](https://github.com/tomato64/tomato64/wiki/Installation-to-Bootable-Flash-Drive)
+    * [Post Install](https://github.com/tomato64/tomato64/wiki/Post-Install)
   * GL.iNet GL-MT6000
     * [Install from OEM Recovery Web Interface](https://github.com/tomato64/tomato64/wiki/GL.iNet-GL%E2%80%90MT6000-(Flint-2)-Installation-Instructions)
       * [Manual Wifi Setup](https://github.com/tomato64/tomato64/wiki/Manual-Wifi-Setup)

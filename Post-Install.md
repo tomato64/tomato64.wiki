@@ -9,6 +9,6 @@ These are harmless, but to prevent them from showing up, navigate to `Advanced -
 ## Change Lan IP from the cli
 If after install you want to change the LAN IP and don't have GUI access or want to do it from the CLI you can run the following  
 `nvram set "lan_ipaddr=192.168.2.1"`
-To Save the change: nvram commit
+To Save the change: `nvram commit`
 
 Changing the IP address to be whatever you want.

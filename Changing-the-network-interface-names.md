@@ -11,7 +11,7 @@ So far I haven't seen a way within proxmox to have fine grained control over whi
 
 This may also be useful for assigning names to USB network devices. Typically the kernel will consistently bring up network interfaces in the same order, but depending on how USB devices are brought up, I wonder if they might not be as consistent.
 
-So deal with these scenarios I've added the `ifrename` utility to Tomato64 that can rename/reorder the interfaces before brining them up.  
+To deal with these scenarios I've added the `ifrename` utility to Tomato64 that can rename/reorder the interfaces before brining them up.  
 
 ### How-to
 To do this you need to create file `/rom/etc/iftab`  

@@ -9,7 +9,7 @@ Follow these instruction taken from the OpenWrt wiki page with some modification
 2. Connect an ethernet cable from a LAN port (lan2-5) of the MT6000 to the ethernet port of your computer.
 3. Unplug the power cord from the MT6000.
 4. Press and hold the “Reset” button on the MT6000, then plug in the power lead while still holding the button.
-5. Keep holding the button and wait for the LED to stabilize (about 10 seconds). Then release the button.
+5. Keep holding the button. The LED will flash blue 6 times and then turn white and stay solid. Then release the button.
 6. On your computer web browser, go to 192.168.1.1, you will see the u-boot web interface.
 7. Select the Tomato64 sysupgrade image then click upload, then continue to flash the MT6000.
 8. When you see "UPDATE IN PROGRESS" wait about 2.5 minutes, then unplug and plug in the router again.

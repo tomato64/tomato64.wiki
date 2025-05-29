@@ -1,5 +1,5 @@
 The Banana Pi BPI-R3 Mini comes with both 8G eMMC flash and SPI-NAND (128 MiB).  
-It should comes pre-installed with a vendor version of OpenWrt.  
+It should come pre-installed with a vendor version of OpenWrt.  
 
 The recommendation is to leave the installation on the NAND side untouched.  
 When doing the installation to eMMC set the hardware switch to boot from the NAND side to write the firmware.  

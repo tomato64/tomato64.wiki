@@ -19,7 +19,7 @@ The uart serial pins aren't labeled, but [this](https://wiki.fw-web.de/doku.php?
 * First switch the boot selector to boot from the NAND and wait for OpenWrt to boot.  
 * Copy `openwrt-mediatek-filogic-bananapi_bpi-r3-mini-emmc-gpt.bin`  to /tmp on the device.
   * With scp on the command line
-  * With winscp
+  * or with winscp
   * or load files to usb and mount with `mount /dev/sda1 /mnt`  
   
 Over the serial connection (I used putty) or over SSH run the following

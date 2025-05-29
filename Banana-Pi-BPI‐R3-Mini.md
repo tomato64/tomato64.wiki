@@ -1,12 +1,32 @@
+The Banana Pi BPI-R3 Mini comes with both 8G eMMC flash and SPI-NAND (128 MiB).  
+It should comes pre-installed with a vendor version of OpenWrt.  
 
+The recommendation is to leave the installation on the NAND side untouched.  
+When doing the installation to eMMC set the hardware switch to boot from the NAND side to write the firmware.  
+After installing switch back to eMMC to boot into the new installation.  
 
+The device I purchased came with the usb to serial cable which may come in handy for troubleshooting.  
+The USB C power port also has a built-in serial chip.
+If you computer USB-C PD(Power Delivery) you can power the device and connect over the serial all in one cable.  
+**However**, even on my relatively modern Dell PC with USB-C PD, it seems when the Wifi started it began to draw too much power would reboot spontaneously. So I always just use the included serial cable.  You may be able to boot, disable the wifi, and then try to run with USB-C PD.  I never tested that, but preventing wifi from starting may help if the device draws more power than your USB-C port can provide.
 
+## Installation
+* Gather all the files you'll need. u-boot files can be found on my website [here.](https://tomato64.org/files/BPI-R3-MINI/U-Boot/)
+* Also grab a Tomato64 firmware image [here.](https://tomato64.org/files/BPI-R3-MINI/)
+* First switch the boot selector to boot from the NAND and wait for OpenWrt to boot.  
+* Copy `openwrt-mediatek-filogic-bananapi_bpi-r3-mini-emmc-gpt.bin`  to /tmp on the device.
+  * With scp on the command line
+  * With winscp
+  * or load files to usb and mount with `mount /dev/sda1 /mnt`  
+  
+Over the serial connection (I used putty) or over SSH run the following
 ```
 wipefs -a /dev/mmcblk0  (opkg update && opkg install wipefs)
 dd if=/dev/zero of=/dev/mmcblk0 bs=1M count=250
-
 dd if=openwrt-mediatek-filogic-bananapi_bpi-r3-mini-emmc-gpt.bin of=/dev/mmcblk0
 reboot
+
+(Reload files again as /tmp will be wiped after reboot)
 
 echo 0 > /sys/block/mmcblk0boot0/force_ro
 dd if=openwrt-mediatek-filogic-bananapi_bpi-r3-mini-emmc-preloader.bin of=/dev/mmcblk0boot0

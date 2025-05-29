@@ -14,11 +14,11 @@ The uart serial pins aren't labeled, but [this](https://wiki.fw-web.de/doku.php?
 
 ## Installation
 * Gather all the files you'll need. u-boot files can be found on my website [here.](https://tomato64.org/files/BPI-R3-MINI/U-Boot/)
-  * My `openwrt-mediatek-filogic-bananapi_bpi-r3-mini-emmc-gpt.bin` file is modified to allow you to use all of the 8Gb Emmc.
-* Also grab a Tomato64 firmware image [here.](https://tomato64.org/files/BPI-R3-MINI/)
+  * My `*-emmc-gpt.bin` file is modified to allow you to use all of the 8Gb Emmc.
+* Grab a Tomato64 firmware image [here.](https://tomato64.org/files/BPI-R3-MINI/)
 * First switch the boot selector to boot from the NAND and wait for OpenWrt to boot.  
-* Copy `openwrt-mediatek-filogic-bananapi_bpi-r3-mini-emmc-gpt.bin`  to /tmp on the device.
-  * With scp on the command line
+* Copy the files to /tmp on the device.
+  * with scp on the command line
   * or with winscp
   * or load files to usb and mount with `mount /dev/sda1 /mnt`  
   
@@ -37,7 +37,7 @@ echo 0 > /sys/block/mmcblk0boot0/force_ro
 dd if=openwrt-mediatek-filogic-bananapi_bpi-r3-mini-emmc-preloader.bin of=/dev/mmcblk0boot0
 dd if=openwrt-mediatek-filogic-bananapi_bpi-r3-mini-emmc-bl31-uboot.fip of=/dev/mmcblk0p3
 dd if=openwrt-mediatek-filogic-bananapi_bpi-r3-mini-initramfs-recovery.itb of=/dev/mmcblk0p4
-dd if=tomato64-bpi-r3-mini-sysupgrade.itb of=/dev/mmcblk0p5
+dd if=tomato64-bpi-r3-mini-sysupgrade.itb of=/dev/mmcblk0p5  (adjust name if needed)
 
 echo 0 > /sys/block/mmcblk0boot1/force_ro
 dd if=EthMD32.dm.bin of=/dev/mmcblk0boot1

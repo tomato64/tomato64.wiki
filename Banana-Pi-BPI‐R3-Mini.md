@@ -6,7 +6,7 @@ When doing the installation to eMMC set the hardware switch to boot from the NAN
 After installing switch back to eMMC to boot into the new installation.  
 
 The device I purchased came with the usb to serial cable which may come in handy for troubleshooting.  
-The USB C power port also has a built-in serial chip.
+The USB-C power port also has a built-in serial chip.
 If you computer USB-C PD(Power Delivery) you can power the device and connect over the serial all in one cable.  
 **However**, even on my relatively modern Dell PC with USB-C PD, it seems when the Wifi started it began to draw too much power would reboot spontaneously. So I always just use the included serial cable.  You may be able to boot, disable the wifi, and then try to run with USB-C PD.  I never tested that, but preventing wifi from starting may help if the device draws more power than your USB-C port can provide.  
 The uart serial pins aren't labeled, but [this](https://wiki.fw-web.de/doku.php?id=en:bpi-r3mini:start#debug-uart) explains their layout.  

@@ -22,7 +22,7 @@ The uart serial pins aren't labeled, but [this](https://wiki.fw-web.de/doku.php?
   * or with winscp
   * or load files to usb and mount with `mount /dev/sda1 /mnt`  
   
-Over the serial connection (I used putty) or over SSH run the following
+* Over the serial connection (I used putty) or over SSH run the following
 ```
 wipefs -a /dev/mmcblk0  (opkg update && opkg install wipefs)
 dd if=/dev/zero of=/dev/mmcblk0 bs=1M count=250
@@ -45,3 +45,7 @@ dd if=EthMD32.DSP.bin bs=16384 seek=1 of=/dev/mmcblk0boot1
 
 sync
 ```
+
+* Unplug the device
+* Flip the switch to boot from eMMC
+* Restore power to the device.

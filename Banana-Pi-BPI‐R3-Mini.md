@@ -56,7 +56,7 @@ You could also try wiping the entire eMMC drive with `dd if=/dev/zero of=/dev/mm
 After doing those steps you should hopefully be up and running on Tomato64!  
 
 ## Caveats
-On the BPI-R3 Mini instead of an ext4 partition for the root filesystem (like the GL-MT6000), it has a squashfs filesystem with an f2fs overlay. This is how OpenWrt is setup for this device, so you do still get a writable filesystem.  The partition layout may or may not change in the future, but as it currently there are a couple caveats.
+On the BPI-R3 Mini instead of an ext4 partition for the root filesystem (like the GL-MT6000), it has a squashfs filesystem with an f2fs overlay. This is how OpenWrt is setup for this device, but you do still get a writable filesystem.  The partition layout may or may not change in the future, but as it currently there are a couple caveats.
 
 * Upgrades with the .tzst file cannot update the kernel.
   * If there is not a kernel change between your current version of Tomato64 and the new version of Tomato64 then this shouldn't be an issue.  If there is a new kernel in the latest version of Tomato64 that you are flashing, you'll be stuck on the old kernel, but I believe the system should still function (untested so far).

@@ -51,4 +51,14 @@ sync
 * Restore power to the device.
 
 If the device is giving you issues booting from eMMC, run all the steps again.  
-You could also try wiping the entire eMMC drive with `dd if=/dev/zero of=/dev/mmcblk0 bs=1M` if its being difficult.
+You could also try wiping the entire eMMC drive with `dd if=/dev/zero of=/dev/mmcblk0 bs=1M` if its being difficult.  
+
+After doing those steps you should hopefully be up and running on Tomato64!  
+
+## Caveats
+On the BPI-R3 Mini instead of an ext4 partition for the root filesystem (like the GL-MT6000), it has a squashfs filesystem with an f2fs overlay. This is how OpenWrt is setup for this device, so you do still get a writable filesystem.  The partition layout may or may not change in the future, but as it currently there are a couple caveats.
+
+* Upgrades with the .tzst file cannot update the kernel.
+  * If there is not a kernel change between your current version of Tomato64 and the new version of Tomato64 then this shouldn't be an issue.  If there is a new kernel in the latest version of Tomato64 that you are flashing, you'll be stuck on the old kernel, but I believe the system should still function (untested so far).
+  * If you want to upgrade to the latest kernel you will have to flash the new `tomato64-bpi-r3-mini-sysupgrade.itb` file laid out in the installation above.  You don't need to do the whole process, just that single file.  **But** make sure you do a backup of your nvram settings and anything else you may have placed on the eMMC, because it **may** not be preserved through this process.
+* Docker may have issues as is uses and overlayfs, and when you stack multiple overlayfs filesystems it doesn't seem to like it. There may be some ways to workaround it, or you may need to use an nvme drive to run it on.

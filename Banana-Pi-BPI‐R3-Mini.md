@@ -50,11 +50,12 @@ sync
 * Flip the switch to boot from eMMC
 * Restore power to the device.
 
-If the device is giving you issues booting from eMMC, run all the steps again.  
-You could also try wiping the entire eMMC drive with `dd if=/dev/zero of=/dev/mmcblk0 bs=1M` if its being difficult.  
-
 After doing those steps you should hopefully be up and running on Tomato64!  
 
+If the device is giving you issues booting from eMMC, run all the steps again.  
+You could also try wiping the entire eMMC drive with `dd if=/dev/zero of=/dev/mmcblk0 bs=1M` if its being difficult.  
+  
+  
 ## Caveats
 On the BPI-R3 Mini instead of an ext4 partition for the root filesystem (like the GL-MT6000), it has a squashfs filesystem with an f2fs overlay. This is how OpenWrt is setup for this device, but you do still get a writable filesystem.  The partition layout may or may not change in the future, but as it currently there are a couple caveats.
 

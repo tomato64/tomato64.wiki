@@ -5,7 +5,7 @@ The recommendation is to leave the installation on the NAND side untouched.
 When doing the installation to eMMC set the hardware switch to boot from the NAND side to write the firmware.  
 After installing switch back to eMMC to boot into the new installation.  
 
-The device I purchased came with the usb to serial cable which may come in handy for troubleshooting.  
+The device I purchased came with the usb to serial cable which may come in handy for troubleshooting and flashing.  
 The USB-C power port also has a built-in serial chip.
 If you computer has USB-C PD(Power Delivery) you can power the device and connect over the serial all in one cable.  
 **However**, even on my relatively modern Dell PC with USB-C PD, it seems when the Wifi started it began to draw too much power would reboot spontaneously. So I always just use the included serial cable.  You may be able to boot, disable the wifi, and then try to run with USB-C PD.  I never tested that, but preventing wifi from starting may help if the device draws more power than your USB-C port can provide.  

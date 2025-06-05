@@ -22,7 +22,6 @@ The uart serial pins aren't labeled, but [this](https://wiki.fw-web.de/doku.php?
   
 * Over the serial connection (I used putty) or over SSH run the following
 ```
-wipefs -a /dev/mmcblk0  (opkg update && opkg install wipefs)
 cd /tmp
 
 echo 0 > /sys/block/mmcblk0boot0/force_ro
@@ -43,7 +42,6 @@ sync
 After doing those steps you should hopefully be up and running on Tomato64!  
 
 If the device is giving you issues booting from eMMC, run all the steps again.  
-You could also try wiping the entire eMMC drive with `dd if=/dev/zero of=/dev/mmcblk0 bs=1M` if its being difficult.  
   
   
 ## Caveats

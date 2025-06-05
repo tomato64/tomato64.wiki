@@ -25,7 +25,7 @@ The uart serial pins aren't labeled, but [this](https://wiki.fw-web.de/doku.php?
 cd /tmp
 
 echo 0 > /sys/block/mmcblk0boot0/force_ro
-dd if=tomato64-mediatek-filogic-bananapi_bpi-r3-mini-emmc-preloader.bin of=/dev/mmcblk0boot0
+dd if=tomato64-bpi-r3-mini-emmc-preloader.bin of=/dev/mmcblk0boot0
 gunzip -c tomato64-bpi-r3-mini.img.gz | dd of=/dev/mmcblk0 conv=fsync
 
 echo 0 > /sys/block/mmcblk0boot1/force_ro

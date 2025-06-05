@@ -42,3 +42,5 @@ sync
 After doing those steps you should hopefully be up and running on Tomato64!  
 
 If the device is giving you issues booting from eMMC, run all the steps again.  
+
+![F_cuBXKawAAYnSM](https://github.com/user-attachments/assets/f35be65f-8046-42cb-96fa-a66211d2484f)

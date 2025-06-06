@@ -16,6 +16,7 @@ The uart serial pins aren't labeled, but [this](https://wiki.fw-web.de/doku.php?
 * Grab the Tomato64 firmware images [here.](https://tomato64.org/files/BPI-R3-MINI/)
 * First switch the boot selector to boot from the NAND and wait for OpenWrt to boot.  
 * Copy the files to /tmp on the device.
+  * with wget from downloads links from the images page
   * with scp `scp -O * root@192.168.1.1:/tmp`
   * or with winscp
   * or load files to usb and mount with `mount /dev/sda1 /mnt`  

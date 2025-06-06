@@ -20,6 +20,7 @@ The uart serial pins aren't labeled, but [this](https://wiki.fw-web.de/doku.php?
   * with scp `scp -O * root@192.168.1.1:/tmp`
   * or with winscp
   * or load files to usb and mount with `mount /dev/sda1 /mnt`  
+    * You may need to install the appropriate filesystem support
   
 * Over the serial connection (I used putty) or over SSH run the following
 ```

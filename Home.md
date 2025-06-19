@@ -13,6 +13,7 @@ Welcome to the tomato64 wiki!
       * [Manual Wifi Setup](https://github.com/tomato64/tomato64/wiki/Manual-Wifi-Setup)
   * Banana Pi BPI-R3 Mini
       * [Install to emmc](https://github.com/tomato64/tomato64/wiki/Banana-Pi-BPI%E2%80%90R3-Mini)
+      * [Modifying the Fan Curve](https://github.com/tomato64/tomato64/wiki/Modifying-the-Fan-Curve)
 * [Upgrade](Upgrade)
 * [Setup Wifi](Setup-a-Wireless-Access-Point-using-Tomato64-&-Proxmox)
 * [Factory Reset](https://github.com/tomato64/tomato64/wiki/Factory-Reset)

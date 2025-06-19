@@ -11,7 +11,7 @@ Even when it does cross the first trip point the speed of the fan is inaudible. 
 If you hit Trip Point 0 the device will very quickly shut down, so be cautious and don't set it too low
 
 The following commands show how to adjust the Trip Points.  
-The temperatures in the examples are what the device is already set at, so adjust as desired.
+The temperatures in the examples are what the device is already set at, so adjust as desired.  
 Multiply your desired Trip Point Temperature (in Celsius) by 1000.
 
 ```

@@ -1,5 +1,4 @@
-### Running:
-Tomato64 can be run directly from .iso without installation media needed. This is usually the preferred option for low spec devices and/or where availability is key (e.g. without a disk there's a component less that can fail). To run from livecd you just need a booting media like a USB stick, a PXE network setup or similar.
+###  Warning - Installation from the ISO on Ventoy is not supported.
 
 ### Installing:
 You now can install Tomato64 using the live cd image. 

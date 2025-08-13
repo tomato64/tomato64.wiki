@@ -14,4 +14,7 @@ The **A2** designation says the SD Card `meets the Application Performance Class
 * Put the SD Card in the BPI-R3
 * Set all dip switches to their high position
 * Plug in power  
+
 If all goes well the router should boot into Tomato64.
+
+### Install to eMMC

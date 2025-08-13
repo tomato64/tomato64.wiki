@@ -1,4 +1,4 @@
-The BPI-R3 can run Tomato64 on an SD Card, or on the internal eMMC.  
+The BPI-R3 can run Tomato64 off an SD Card, or on the internal eMMC.  
 Installation to SD Card is very simple while installation to eMMC is a little more involved.  
 In my testing the read/write speeds is much faster on eMMC that on the SD Card, at least with the one I used, maybe others would be faster.  
 If you do opt to run on SD card it is highly recommended to use a high quality SD Card.  

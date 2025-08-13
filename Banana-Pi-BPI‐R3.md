@@ -8,13 +8,18 @@ The **A2** designation says the SD Card `meets the Application Performance Class
 
 # Installation
 ### Install to SD Card
-* Grab the Tomato64 firmware images [here.](https://tomato64.org/files/BPI-R3/)
+* Grab the Tomato64 firmware images [here](https://tomato64.org/files/BPI-R3/)
 * Download the SDCARD image and flash it to you SD Card
   * [balenaEtcher](https://etcher.balena.io/) is a good Open Source option
-* Put the SD Card in the BPI-R3
-* Set all dip switches to their high position
+* Insert the SD Card in the BPI-R3 and set all dip switches to their high position (A=1 B=1 C=1 D=1)
 * Plug in power  
 
 If all goes well the router should boot into Tomato64.
 
 ### Install to eMMC
+Installing to eMMC is a little more involved.
+* Download the OpenWrt BPI-R3 sdcard image from the [OpenWrt Firmware Selector](https://firmware-selector.openwrt.org/)
+* Flash the image to an SD Card and boot with aal dip switches in their high position (A=1 B=1 C=1 D=1)
+  * [balenaEtcher](https://etcher.balena.io/) is a good Open Source option
+*  Once you've booted into OpenWrt run the following to install OpenWrt to the nand chip
+   * fw_setenv bootcmd "env default bootcmd ; saveenv ; run ubi_init ; bootmenu 0"

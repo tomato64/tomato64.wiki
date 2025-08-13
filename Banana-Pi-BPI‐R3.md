@@ -23,9 +23,14 @@ The installation steps below will perform the following
 3. Install OpenWrt to eMMC (we just to get some needed boot files installed)
 4. Install Tomato64 to eMMC
 
-For some of the steps you can choose to run a command from within the OpenWrt environment,  
-or if you have serial console connected you can select install options from the bootloader menu.
+*  For some of the steps you can choose to run a command from within the OpenWrt environment,  
+or if you have serial console connected you can select install options from the bootloader menu.  
 
+*  Some of the steps will require you to adjust the dip switches on the side of the device.  
+(A=1) for example means to set dip switch A to its 'high' position.  
+(B=0) means to set the dip switch or its 'down position, angled toward the board.
+
+### Steps
 * Tomato64 BPI-R3 eMMC firmware images are available [here](https://tomato64.org/files/BPI-R3/)
 * Download the OpenWrt BPI-R3 sdcard image from the [OpenWrt Firmware Selector](https://firmware-selector.openwrt.org/)
 * Flash the image to an SD Card and boot with all dip switches in their high position (A=1 B=1 C=1 D=1).

@@ -11,3 +11,5 @@ The **A2** designation says the SD Card `meets the Application Performance Class
 * Grab the Tomato64 firmware images [here.](https://tomato64.org/files/BPI-R3/)
 * Download the SDCARD image and flash it to you SD Card
   * [balenaEtcher](https://etcher.balena.io/) is a good Open Source option
+* Put the SD Card in the BPI-R3
+* Set all dip switches to their high position

@@ -11,6 +11,8 @@ Welcome to the tomato64 wiki!
   * GL.iNet GL-MT6000
     * [Install from OEM Recovery Web Interface](https://github.com/tomato64/tomato64/wiki/GL.iNet-GL%E2%80%90MT6000-(Flint-2)-Installation-Instructions)
       * [Manual Wifi Setup](https://github.com/tomato64/tomato64/wiki/Manual-Wifi-Setup)
+  * Banana Pi BPI-R3
+      * [Installation](https://github.com/tomato64/tomato64/wiki/Banana-Pi-BPI%E2%80%90R3)
   * Banana Pi BPI-R3 Mini
       * [Install to emmc](https://github.com/tomato64/tomato64/wiki/Banana-Pi-BPI%E2%80%90R3-Mini)
       * [Modifying the Fan Curve](https://github.com/tomato64/tomato64/wiki/Modifying-the-Fan-Curve)

@@ -22,3 +22,6 @@ Welcome to the tomato64 wiki!
 * [Docker](https://github.com/tomato64/tomato64/wiki/Docker)
 * [Root Filesystem read/write or read-only](https://github.com/tomato64/tomato64/wiki/root-filesystem-read-write-or-read%E2%80%90only)
 * [Changing interfaces names](https://github.com/tomato64/tomato64/wiki/Changing-the-network-interface-names)
+
+Additional Info
+* [Getting help](https://github.com/tomato64/tomato64/wiki/Help-%E2%80%90-how-to-get-it)

@@ -13,6 +13,7 @@ Welcome to the tomato64 wiki!
       * [Manual Wifi Setup](https://github.com/tomato64/tomato64/wiki/Manual-Wifi-Setup)
   * Banana Pi BPI-R3
       * [Installation](https://github.com/tomato64/tomato64/wiki/Banana-Pi-BPI%E2%80%90R3)
+      * [Move install to nvme](https://github.com/tomato64/tomato64/wiki/BPI%E2%80%90R3-%E2%80%90-Move-root-filesystem-to-nvme-storage)
   * Banana Pi BPI-R3 Mini
       * [Install to emmc](https://github.com/tomato64/tomato64/wiki/Banana-Pi-BPI%E2%80%90R3-Mini)
       * [Modifying the Fan Curve](https://github.com/tomato64/tomato64/wiki/Modifying-the-Fan-Curve)

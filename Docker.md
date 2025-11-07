@@ -3,6 +3,9 @@ To start the docker daemon run the following code or put into the init scripts
 
 ```
 cgroupfs-mount
+or (newer releases)
+mount -t cgroup2 none /sys/fs/cgroup
+
 start-stop-daemon -b -S -n dockerd -x dockerd -- --data-root="/opt/var/lib/docker"
 ```
 After that the docker should work to start creating containers.

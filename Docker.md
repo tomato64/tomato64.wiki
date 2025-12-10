@@ -31,6 +31,13 @@ docker run --restart=unless-stopped --name openspeedtest -d -p 3000:3000 -p 3001
 docker update --restart=unless-stopped openspeedtest
 ```
 
+## The web interface way: Portainer
+One container you should really consider if you are to use containers is Portainer which provides an easy to use Web GUI to automate Docker tasks via a web interface.
+```
+docker run -d -p 9000:9000 -p 9443:9443 --name portainer --restart=unless-stopped -v /opt/var/lib/docker/portainer_data:/data -v /var/run/docker.sock:/var/run/docker.sock portainer/portainer-ce:latest
+```
+After this access the Administration Interface on https://ROUTERIP:9443
+
 
 ## Stop/Uninstall procedure
 

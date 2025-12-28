@@ -20,12 +20,11 @@ If all went well, the router should boot into Tomato64.
 
 ## Install to eMMC
 Installing to eMMC requires booting from SD Card first, then flashing the image to the internal storage.
+The same image works for both eMMC and SD Card
 
 ### Steps
 * Tomato64 NanoPi R6S firmware image is available [here](https://tomato64.org/files/NANOPI-R6S/).
-* Download the sysupgrade image.
-* Flash the sysupgrade image to an SD Card and boot the NanoPi R6S from it.
-  * [balenaEtcher](https://etcher.balena.io/) is a good Open Source option to image SD Cards.
+* Follow the step above to install to SD Card
 * Once you've booted into Tomato64 from the SD Card, transfer the sysupgrade image to the device.
   You can:
   * Use `wget` to download the firmware from the project web page [here](https://tomato64.org/files/R6S/).

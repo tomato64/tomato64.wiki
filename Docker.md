@@ -3,8 +3,10 @@ The following recipes guide you though the installation/configuration/removal of
 
 ## Setting up Docker on T64
 ```
+# NOTE ONE OR THE OTHER NOT BOTH!
+# older versions possibly x86 mount command
 cgroupfs-mount
-# or (newer releases)
+# newer firmware versions flint2 mount command 
 mount -t cgroup2 none /sys/fs/cgroup
 ```
 

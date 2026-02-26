@@ -19,6 +19,8 @@ Welcome to the tomato64 wiki!
       * [Modifying the Fan Curve](https://github.com/tomato64/tomato64/wiki/Modifying-the-Fan-Curve)
   * Friendly Elec NanoPi R6S
       * [Installation](https://github.com/tomato64/tomato64/wiki/NanoPi-R6S)
+  * Friendly Elec NanoPi R5S
+      * [Installation](https://github.com/tomato64/tomato64/wiki/NanoPi-R5S)
 * [Upgrade](Upgrade)
 * [Setup Wifi](Setup-a-Wireless-Access-Point-using-Tomato64-&-Proxmox)
 * [Factory Reset](https://github.com/tomato64/tomato64/wiki/Factory-Reset)

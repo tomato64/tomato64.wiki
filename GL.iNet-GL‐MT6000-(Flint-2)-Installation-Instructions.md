@@ -1,5 +1,6 @@
 Tomato64 for the GL.iNet GL-MT6000 can be installed from the OEM Recovery Web Interface.  
-Downloads for this device can be found at [https://tomato64.org/](https://tomato64.org/)
+Downloads for this device can be found at [https://tomato64.org/](https://tomato64.org/)  
+**After downloading the zipped image, unzip the file to extract the .bin firmware file before proceeding with the installation.**
 
 ### Installation Instructions
 

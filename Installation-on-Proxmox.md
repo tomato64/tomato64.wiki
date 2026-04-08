@@ -88,19 +88,48 @@ Unselect the `Firewall` option then `Add`.
 <br>
 <br>
 
-Navigate to your proxmox `Shell`
+## Starting the VM and configuring it
+
+Assuming the new VM ID is 100:
+
+From the left-hand tree menu, select the newly created Virtual Machine ID 100
+
+Click on the "Start" button in the contextual function bar, near the top of the window
+
+Navigate to your proxmox `Console`
 
 ![247412872-04890059-8e7f-450d-aa31-842d428dbc44](https://github.com/tomato64/tomato64/assets/2523667/0fce1520-e87e-47c3-9b4c-0284765675be)
 <br>
 <br>
 <br>
 
-Run the following command to 
+Run the following commands to 
 * install unzip.  
 * Download the latest tomato64 image with the correct url.  
 * Unzip the image.  
 * Import the image to our vm.
 
+```
+apt update
+apt install unzip
+wget https://tomato64.org/x86_64/.../tomato64.zip
+unzip tomato64.zip
+qm importdisk 100 tomato64.img local-zfs (substitute local-zfs with your appropriate storage)
+```
+```
+apt update
+apt install unzip
+wget https://tomato64.org/x86_64/.../tomato64.zip
+unzip tomato64.zip
+qm importdisk 100 tomato64.img local-zfs (substitute local-zfs with your appropriate storage)
+```
+```
+apt update
+apt install unzip
+wget https://tomato64.org/x86_64/.../tomato64.zip
+unzip tomato64.zip
+qm importdisk 100 tomato64.img local-zfs (substitute local-zfs with your appropriate storage)
+```
 ```
 apt update
 apt install unzip

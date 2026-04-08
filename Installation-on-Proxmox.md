@@ -16,7 +16,9 @@
 
 **You will also need at least 2 network interfaces to run Tomato64 as a router.**
 
-Click on `Create VM`  
+## Creating the VM
+
+Click on `Create VM` button in action bar near top of interface
 
 Give you VM a name
 
@@ -88,15 +90,9 @@ Unselect the `Firewall` option then `Add`.
 <br>
 <br>
 
-## Starting the VM and configuring it
+## Configuring the VM
 
 Assuming the new VM ID is 100:
-
-From the left-hand tree menu, select the newly created Virtual Machine ID 100
-
-Click on the "Start" button in the contextual function bar, near the top of the window
-
-Navigate to your proxmox `Console`
 
 ![247412872-04890059-8e7f-450d-aa31-842d428dbc44](https://github.com/tomato64/tomato64/assets/2523667/0fce1520-e87e-47c3-9b4c-0284765675be)
 <br>
@@ -104,38 +100,27 @@ Navigate to your proxmox `Console`
 <br>
 
 Run the following commands to 
-* install unzip.  
+* update list of app packages and install unzip.  
 * Download the latest tomato64 image with the correct url.  
 * Unzip the image.  
 * Import the image to our vm.
+```
+apt update && apt install unzip
+```
+Visit [tomato64.org](https://tomato64.org/files/x86_64/) and choose either a nightly (unstable) build or a release (eg. 2026.1.1) build. Copy-paste the link, substituting the appropriate URL in the following command:
+```
+wget https://tomato64.org/files/x86_64/.../tomato-uefi-x86_64_v2+.img.zip
+```
+```
+unzip tomato64.zip (substitute with your appropriate filename)
+```
+```
+qm importdisk 100 tomato64.img local-zfs (substitute local-zfs and tomato64.img with your appropriate storage and filename respectively)
+```
 
+You should see the successful message
 ```
-apt update
-apt install unzip
-wget https://tomato64.org/x86_64/.../tomato64.zip
-unzip tomato64.zip
-qm importdisk 100 tomato64.img local-zfs (substitute local-zfs with your appropriate storage)
-```
-```
-apt update
-apt install unzip
-wget https://tomato64.org/x86_64/.../tomato64.zip
-unzip tomato64.zip
-qm importdisk 100 tomato64.img local-zfs (substitute local-zfs with your appropriate storage)
-```
-```
-apt update
-apt install unzip
-wget https://tomato64.org/x86_64/.../tomato64.zip
-unzip tomato64.zip
-qm importdisk 100 tomato64.img local-zfs (substitute local-zfs with your appropriate storage)
-```
-```
-apt update
-apt install unzip
-wget https://tomato64.org/x86_64/.../tomato64.zip
-unzip tomato64.zip
-qm importdisk 100 tomato64.img local-zfs (substitute local-zfs with your appropriate storage)
+unused0: successfully imported disk 'local-zfs:104/vm-100-disk-1.raw'
 ```
 
 Navigate to `100 (tomato64)` -> `Hardware`
@@ -145,15 +130,15 @@ Navigate to `100 (tomato64)` -> `Hardware`
 <br>
 <br>
 
-Double Click on `Unused Disk 0` then `Add`
+Double Click on `Unused Disk 0`, in the popup that opens then click `Add`
 
 ![247443170-07a1358f-ab6d-4e5c-a6be-2f0fb33a29f2](https://github.com/tomato64/tomato64/assets/2523667/2bf532ed-ad36-48e4-b8ab-860f118e9a17)
 <br>
 <br>
 <br>
 
-Click on `Disk Action` -> Resize.  
-Enter the desired amount to increase the disk size, then click `Resize Disk`
+Click on `Hard Disk (scsi0)` -> `Disk Action` -> Resize.  
+Enter the desired amount to increase the disk size, eg. 10 for 10 GB, then click `Resize Disk`
 
 ![247440327-c8c119a6-4203-44fa-94eb-4b0a65817b06](https://github.com/tomato64/tomato64/assets/2523667/ccee7d78-9dd1-46bb-ba14-28ca966d6e9c)
 <br>
@@ -175,7 +160,7 @@ Double Click on `Start at boot`, check `Start at boot`, then `OK`
 <br>
 
 Double Click on `Boot Order`  
-Drag `scsi0` to the top and enable it, and disable all other devices.
+Drag our new disk `scsi0` to the top and enable it, and disable all other boot devices.
 
 ![247439355-67904a3d-d1aa-40aa-99da-eaa2699e1870](https://github.com/tomato64/tomato64/assets/2523667/a5ab4c58-9ad8-4dbb-9c1e-1dc189fdbf6b)
 <br>

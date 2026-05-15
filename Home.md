@@ -1,4 +1,6 @@
-Welcome to the tomato64 wiki!
+Welcome to the tomato64 wiki! 
+
+[Changelog](https://www.linksysinfo.org/index.php?threads/tomato64-releases.78390/)
 
 * Installation
   * x86_64

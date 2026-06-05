@@ -3,14 +3,14 @@ Welcome to the tomato64 wiki!
 [Changelog](https://www.linksysinfo.org/index.php?threads/tomato64-releases.78390/)
 
 * Installation
-  * x86_64
+  * **x86_64**
     * [Install/run from the live cd image](Installation-running-from-the-live-cd-image)
     * [Install on Proxmox](Installation-on-Proxmox)
       * [Notes for running in a VM](https://github.com/tomato64/tomato64/wiki/Notes-for-running-in-a-VM-(Forbidden-Router))
       * [Notes for using vlans](https://github.com/tomato64/tomato64/wiki/Notes-for-using-vlans)
     * [Install to Bootable Flash Drive](https://github.com/tomato64/tomato64/wiki/Installation-to-Bootable-Flash-Drive)
     * [Post Install](https://github.com/tomato64/tomato64/wiki/Post-Install)
-  * GL.iNet GL-MT6000
+  * **GL.iNet GL-MT6000**
     * [Install from OEM Recovery Web Interface](https://github.com/tomato64/tomato64/wiki/GL.iNet-GL%E2%80%90MT6000-(Flint-2)-Installation-Instructions)
   * GL.iNet GL-MT3600BE
     * [Installation Instructions](https://github.com/tomato64/tomato64/wiki/GL.iNet-GL%E2%80%90MT3600BE-(Beryl-7)-Installation-Instructions)

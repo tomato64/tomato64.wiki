@@ -1,6 +1,6 @@
-The Banana Pi BPI-R3 Mini, when purchased new is usually dispatched unassembled, so you are aspected to put all the parts together. It's not difficult but required time and some reading. Be mindful in case you are looking for a ready to go device this might not be the best option.
+The Banana Pi BPI-R3 Mini, when purchased new is usually dispatched unassembled, so you are aspected to put all the parts together. It's not difficult but requires time and some reading. Be mindful in case you are looking for a ready to go device this might not be the best option.
 
-The BPI-R3 Mini comes with both 8G eMMC flash and SPI-NAND (128 MiB).
+The BPI-R3 Mini comes with both 8GB eMMC flash and SPI-NAND (128 MiB).
 The NAND particularly is the default booting partition and should come pre-installed with a vendor version of OpenWrt.
 One potential option is to power the device via usb-c while using the leftmost port (LAN) to connect an Ethernet patch to your client device.
 

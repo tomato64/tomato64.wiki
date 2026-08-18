@@ -5,7 +5,7 @@
 
 
 Preconditions, you are dealing with a baremetal device (no OpenWRT installed on the NAND partition, or (like I did) you messed up badly the configuration and you are unable to boot from either NAND or eMMC.
-So the device has not bootable code and fails to load any code at all.
+So the device is bricked and has no working bootable code.
 
 Contrary to other routers this device doesn't support TFTP from HW, nor is able to boot from any other local storage other than NAND/eMMC (not even NVME). There's instead a need to run in RAM a compatible Linux on the device and perform whatever operation from this environment only. This includes uploading the Open-WRT and flash it so that it can boot the recovery environment from NAND. Once this is achieved the standard eMMC installation procedure can be followed.
 

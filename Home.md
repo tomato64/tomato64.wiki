@@ -20,6 +20,7 @@ Welcome to the tomato64 wiki!
   * **Banana Pi BPI-R3 Mini**
       * [Install to emmc](https://github.com/tomato64/tomato64/wiki/Banana-Pi-BPI%E2%80%90R3-Mini)
       * [Modifying the Fan Curve](https://github.com/tomato64/tomato64/wiki/Modifying-the-Fan-Curve)
+      * [Recovery procedure](https://github.com/tomato64/tomato64/wiki/Banana-Pi-BPI%E2%80%90R3-Mini-Recovery)
   * **Friendly Elec NanoPi R5S**
       * [Installation](https://github.com/tomato64/tomato64/wiki/NanoPi-R5S)
   * **Friendly Elec NanoPi R6S**

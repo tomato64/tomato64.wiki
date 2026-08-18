@@ -4,10 +4,14 @@
 ***
 
 
-Preconditions, you are dealing with a baremetal device (no OpenWRT installed on the NAND partition, or (like I did) you messed up badly the configuration and you are unable to boot from either NAND or eMMC.
+## Preconditions
+
+you are dealing with a baremetal device (no OpenWRT installed on the NAND partition, or (like I did) you messed up badly the configuration and you are unable to boot from either NAND or eMMC.
 So the device is bricked and has no working bootable code.
 
-Contrary to other routers this device doesn't support TFTP from HW, nor is able to boot from any other local storage other than NAND/eMMC (not even NVME). There's instead a need to run in RAM a compatible Linux on the device and perform whatever operation from this environment only. This includes uploading the Open-WRT and flash it so that it can boot the recovery environment from NAND. Once this is achieved the standard eMMC installation procedure can be followed.
+Contrary to other routers this device doesn't support TFTP from HW, nor is able to boot from any other local storage other than NAND/eMMC (not even NVME). Also there's no HW reset pin/switch. There's instead a need to load and run in RAM a compatible Linux on the device itself and perform whatever operation from this environment only. This includes uploading the Open-WRT and flash it so that it can boot the recovery environment from NAND. Once this is achieved the standard eMMC installation procedure can be followed.
+
+## Preparation
 
 - Place the booting switch to eMMC for this "NAND recovery procedure". It doesn't boot any ways, but there's a reason for this action. 
 - Download these two files:
@@ -18,6 +22,9 @@ https://ftp.woudstra.mywire.org/uartboot/uart-bpir3m-fip.bin
 
 - Download the [mtk_uartboot](https://github.com/981213/mtk_uartboot/releases) relevant to your system, place it in the very same folder where the .bin referenced above live.
 - plug the USB-UART in your device. THe USB-UART will have the pins labeled, on the banana side connections from the edge of board: GND,RX,TX (remember RX/TX swap on your adaptor). Once installed open your device manager and note down the COM reference e.g. COM8
+
+## Setting up the RAM environment
+
 - assuming you are in the correct folder run this command:
 ```
 ./mtk_uartboot.exe -p uart-bpir3m-atf.bin -f uart-bpir3m-fip.bin --aarch64 -s COM8
@@ -75,6 +82,15 @@ bash-5.3#
 ```
 
 The leftmost 4 lights on the board (red, green and 2x blue) are all on at this stage. Now you are 1/2 way, your banana R3 mini runs Linux from RAM but it still doesn't have an bootable/unusable filesystem.
+
+***
+
+## Uploading Open-WRT for intallation on NAND
+
+***
+
+## Installing Open-WRT on NAND
+
 
 ***
 

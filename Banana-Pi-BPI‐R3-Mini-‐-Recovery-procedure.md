@@ -17,7 +17,7 @@ https://ftp.woudstra.mywire.org/uartboot/uart-bpir3m-fip.bin
 ```
 
 - Download the [mtk_uartboot](https://github.com/981213/mtk_uartboot/releases) relevant to your system, place it in the very same folder where the .bin referenced above live.
-- plug the USB-UART with GND,TX and RX connected on both sides (TX and RX are inverted!).
+- plug the USB-UART in your device. THe USB-UART will have the pins labeled, on the banana side connections from the edge of board: GND,RX,TX (remember RX/TX swap on your adaptor). Once installed open your device manager and note down the COM reference e.g. COM8
 - assuming you are in the correct folder run this command:
 ```
 ./mtk_uartboot.exe -p uart-bpir3m-atf.bin -f uart-bpir3m-fip.bin --aarch64 -s COM8

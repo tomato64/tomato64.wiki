@@ -5,7 +5,7 @@
 
 
 Preconditions, you are dealing with a baremetal device (no OpenWRT installed on the NAND partition, or (like I did) you messed up badly the configuration and you are unable to boot from either NAND or eMMC.
-So the device has not bootable code and fails as it poers up.
+So the device has not bootable code and fails to load any code at all.
 
 - Place the booting switch to eMMC for this "NAND recovery procedure". It doesn't boot any ways, but there's a reason for this action. 
 - Download these two files:
@@ -14,7 +14,7 @@ https://ftp.woudstra.mywire.org/uartboot/uart-bpir3m-atf.bin
 https://ftp.woudstra.mywire.org/uartboot/uart-bpir3m-fip.bin
 ```
 
-- Download **mtk** relevant to your system in the very same folder from [here](https://github.com/981213/mtk_uartboot/releases)
+- Download the [mtk_uartboot](https://github.com/981213/mtk_uartboot/releases) relevant to your system, place it in the very same folder where the .bin referenced above live.
 - plug the USB-UART with GND,TX and RX connected on both sides (TX and RX are inverted!).
 - assuming you are in the correct folder run this command:
 ```
@@ -65,11 +65,11 @@ NOTICE:  Received FIP 0x24dd1e8 @ 0x4a000000 ...
 ==================================
 ```
 
-- At this point your COMx is released and you can connect via a whatever serial terminal at "115200 8N1 no-flow-control".
-type enter and you should see:
+- At this point your COMx is released and you can connect via a whatever serial terminal at "COMx 115200 8N1 no-flow-control".
+Type enter and you should see:
 
 ```
 bash-5.3#
 ```
 
-now you are 1/2 way. Your banana runs Linux from RAM but you still have an unbootable/unusable filesystem.
+Now you are 1/2 way. Your banana R3 mini runs Linux from RAM but it still doesn't have an bootable/unusable filesystem.

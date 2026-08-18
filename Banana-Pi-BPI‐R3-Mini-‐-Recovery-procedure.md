@@ -4,10 +4,10 @@
 ***
 
 
-Preconditions, you are dealing with a baremetal device (no OpenWRT installed on the NADN partition, or (like I did) you messed up badly the configuration and you are unable to boot from either NAND or eMMC.
+Preconditions, you are dealing with a baremetal device (no OpenWRT installed on the NAND partition, or (like I did) you messed up badly the configuration and you are unable to boot from either NAND or eMMC.
 So the device has not bootable code and fails as it poers up.
 
-- Place the booting switch to eMMC for this NAND recovery procedure (it doesn't boot any ways, but there's a reason for this action) 
+- Place the booting switch to eMMC for this "NAND recovery procedure". It doesn't boot any ways, but there's a reason for this action. 
 - Download these two files:
 ```
 https://ftp.woudstra.mywire.org/uartboot/uart-bpir3m-atf.bin

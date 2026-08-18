@@ -87,6 +87,47 @@ The leftmost 4 lights on the board (red, green and 2x blue) are all on at this s
 
 ## Uploading Open-WRT for intallation on NAND
 
+The best way to upload the files on the device is via USB. Make sure you have a USB stick formatted FAt32.
+
+
+- Change the boot switch to eMMC
+
+- copy file to USB formatted FAT32
+https://drive.google.com/file/d/1MFVF2ir4Vwm8cLI06j5WFdDSx8QFrykC/view?usp=drive_link
+
+- Once the UB with the correct files is plugges into the Banana:
+```
+usb start
+ls usb 0:1
+```
+
+- Set load address
+```
+setenv loadaddr 0x46000000
+```
+
+- Load the single-image into RAM
+```
+fatload usb 0:1 $loadaddr mtk-bpi-r3mini-NAND-20231115-single-image.bin
+```
+
+- Completely erase the NAND
+```
+mtd erase spi-nand0
+```
+
+- Write the entire stock image
+```
+mtd write spi-nand0 $loadaddr 0x0 $filesize
+```
+
+- Reboot
+```
+reset
+```
+
+- Change the boot switch to NAND
+
 ***
 
 ## Installing Open-WRT on NAND

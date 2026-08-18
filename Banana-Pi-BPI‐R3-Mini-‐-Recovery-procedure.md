@@ -7,6 +7,8 @@
 Preconditions, you are dealing with a baremetal device (no OpenWRT installed on the NAND partition, or (like I did) you messed up badly the configuration and you are unable to boot from either NAND or eMMC.
 So the device has not bootable code and fails to load any code at all.
 
+Contrary to other routers this device doesn't support TFTP from HW, nor is able to boot from any other local storage other than NAND/eMMC (not even NVME). There's instead a need to run in RAM a compatible Linux on the device and perform whatever operation from this environment only. This includes uploading the Open-WRT and flash it so that it can boot the recovery environment from NAND. Once this is achieved the standard eMMC installation procedure can be followed.
+
 - Place the booting switch to eMMC for this "NAND recovery procedure". It doesn't boot any ways, but there's a reason for this action. 
 - Download these two files:
 ```
@@ -73,3 +75,7 @@ bash-5.3#
 ```
 
 Now you are 1/2 way. Your banana R3 mini runs Linux from RAM but it still doesn't have an bootable/unusable filesystem.
+
+***
+
+To be continued...

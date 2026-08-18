@@ -74,7 +74,7 @@ Type enter and you should see:
 bash-5.3#
 ```
 
-Now you are 1/2 way. Your banana R3 mini runs Linux from RAM but it still doesn't have an bootable/unusable filesystem.
+The leftmost 4 lights on the board (red, green and 2x blue) are all on at this stage. Now you are 1/2 way, your banana R3 mini runs Linux from RAM but it still doesn't have an bootable/unusable filesystem.
 
 ***
 

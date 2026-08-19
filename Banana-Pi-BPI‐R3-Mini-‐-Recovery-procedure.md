@@ -1,9 +1,3 @@
-*Work in Progress...*
-
-
-***
-
-
 ## Preconditions
 
 you are dealing with a baremetal device (no OpenWRT installed on the NAND partition, or (like I did) you messed up badly the configuration and you are unable to boot from either NAND or eMMC. So the device is bricked and has no working bootable code. Your client device is Windows. 

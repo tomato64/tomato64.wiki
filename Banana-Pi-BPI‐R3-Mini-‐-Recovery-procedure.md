@@ -117,10 +117,9 @@ BPI-R3M> mtd write spi-nand0 ${loadaddr} 0 ${filesize}
 ```
 BPI-R3M> mtd read spi-nand0 ${loadaddr} 0 0x10000
 BPI-R3M> md ${loadaddr} 0x40
-BPI-R3M> md ${loadaddr} 0x40
 46000000: 4e495053 21444e41 00000001 00000010  SPINAND!........
 ```
-You should see a valid header (e.g. **SPINAND!** at the start)
+The last command will print out many lines but on the very first you should see a valid header (e.g. **SPINAND!**)
 
 
 ## Finalisation

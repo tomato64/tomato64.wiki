@@ -18,9 +18,9 @@ Welcome to the tomato64 wiki!
       * [Installation](https://github.com/tomato64/tomato64/wiki/Banana-Pi-BPI%E2%80%90R3)
       * [Move install to nvme](https://github.com/tomato64/tomato64/wiki/BPI%E2%80%90R3-%E2%80%90-Move-root-filesystem-to-nvme-storage)
   * **Banana Pi BPI-R3 Mini**
-      * [Install to emmc](https://github.com/tomato64/tomato64/wiki/Banana-Pi-BPI%E2%80%90R3-Mini)
-      * [Modifying the Fan Curve](https://github.com/tomato64/tomato64/wiki/Modifying-the-Fan-Curve)
-      * [Recovery procedure (work in progress)](Banana-Pi-BPI%E2%80%90R3-Mini-%E2%80%90-Recovery-procedure)
+      * [Install to emmc](Banana-Pi-BPI%E2%80%90R3-Mini)
+      * [Modifying the Fan Curve](Modifying-the-Fan-Curve)
+      * [NAND recovery procedure](Banana-Pi-BPI%E2%80%90R3-Mini-%E2%80%90-Recovery-procedure)
   * **Friendly Elec NanoPi R5S**
       * [Installation](https://github.com/tomato64/tomato64/wiki/NanoPi-R5S)
   * **Friendly Elec NanoPi R6S**

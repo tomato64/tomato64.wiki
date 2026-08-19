@@ -106,17 +106,18 @@ BPI-R3M> mtd write spi-nand0 ${loadaddr} 0 ${filesize}
 ```
 BPI-R3M> mtd read spi-nand0 ${loadaddr} 0 0x10000
 BPI-R3M> md ${loadaddr} 0x40
+BPI-R3M> md ${loadaddr} 0x40
+46000000: 4e495053 21444e41 00000001 00000010  SPINAND!........
 ```
-You should see a valid header (e.g. SPINAND! at the start)
+You should see a valid header (e.g. **SPINAND!** at the start)
 
 
 ## Finalisation
 ```
 reset
 ```
-- power off
-- move the switch to NAND
+- then unplug
+- move the boot switch to NAND
 - power on and let it boot
-- A menu will appear this means you have fully restore the NAND booting functionality of your device.
-
-- if you now need to install Tomato 64 follow the eMMC installation guide.
+- You might want to unplug and plug back the USB-UART to allow the booting, on the ver same COMx a menu will appear this means you have fully restore the NAND booting functionality of your device.
+- if you now need to install Tomato64 follow the [eMMC installation guide](Banana-Pi-BPI%E2%80%90R3-Mini).

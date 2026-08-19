@@ -2,15 +2,17 @@
 
 you are dealing with a baremetal device (no OpenWRT installed on the NAND partition, or (like I did) you messed up badly the configuration and you are unable to boot from either NAND or eMMC. So the device is bricked and has no working bootable code. Your client device is Windows. 
 
-Contrary to other routers this device doesn't support TFTP from HW, nor is able to boot from any other local storage other than NAND/eMMC (not even NVME). Also there's no HW reset pin/switch. NOTE: you as a matter of facts boot from other media (SD/NVME) but U-BOOT needs to loaded and run from NAND first so it's a catch 22 situation.
+Contrary to other routers this device doesn't support TFTP from HW, nor is able to boot from any other local storage other than NAND/eMMC (not even NVME). Also there's no HW reset pin/switch. NOTE: In truth you could boot from other media (SD/NVME/TFTP,etc), but U-BOOT needs to loaded and run from NAND first, so it's a catch 22 situation. You must have a working bootable partition to be able to do anything with this device.
 
 
-THe pproach taken there is to run a compatible Linux in RAM on the device itself and perform whatever operation from this environment only. This includes uploading the Open-WRT and flash it so that it can boot the recovery environment from NAND. Once this is achieved the standard eMMC installation procedure can be followed. To feed Linux we need to relay on the USB-UART adaptor and mtk_uartboot running on your client.
+The pproach taken here is to run a compatible Linux in RAM on the device itself and perform whatever flashing/repairing operation needed from this environment. This includes uploading the u-boot, and flash it so that it can boot the recovery environment from NAND including a basic version of OpenWRT. Once this is achieved the standard eMMC installation procedure can be followed. To feed Linux we need to relay on the USB-UART adaptor and a utility called **mtk_uartboot** running on your client.
+
+There are a number of way to recover this but it was desided to go for USB storage, as this is the simplet and fastest method.
 
 
 ## Preparation
 
-- Place the booting switch to eMMC
+- Place the booting switch on the Banana to eMMC
 - Prepare a USB drive formatted in FAT32
 - Download this file into the USB:
 ```
@@ -19,7 +21,7 @@ https://drive.google.com/file/d/1MFVF2ir4Vwm8cLI06j5WFdDSx8QFrykC/view?usp=drive
 
 - Download the [mtk_uartboot](https://github.com/981213/mtk_uartboot/releases) relevant to your system, place it locally on your disk e.g. C:\recovery
 - plug the USB-UART in your device. THe USB-UART will have the pins labelled, on the banana side connections from the edge of board: GND,RX,TX (remember RX/TX swap on your adaptor). Once plugged, open your device manager and note down the COM reference e.g. COM8
-- Download the files needed to run Linux in RAM under the same folder:
+- Download the files needed to run Linux in RAM under the same recovery folder:
 [bpi-r3mini_ram_bl2.bin](https://drive.google.com/file/d/1nLJym1CVdXpXFwn3ZS-izop_TSz4zF3b/view?usp=drive_link)
 [bpi-r3mini_ram_fip.bin](https://drive.google.com/file/d/1mAB8fFNAHp1Q5rClDQiM1hhaDys68bE5/view?usp=drive_link)
 

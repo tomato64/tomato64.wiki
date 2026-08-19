@@ -23,21 +23,37 @@ THe pproach taken there is to run a compatible Linux in RAM on the device itself
 https://drive.google.com/file/d/1MFVF2ir4Vwm8cLI06j5WFdDSx8QFrykC/view?usp=drive_link
 ```
 
-- Download the [mtk_uartboot](https://github.com/981213/mtk_uartboot/releases) relevant to your system, place them under e.g. C:\recovery
+- Download the [mtk_uartboot](https://github.com/981213/mtk_uartboot/releases) relevant to your system, place it locally on your disk e.g. C:\recovery
 - plug the USB-UART in your device. THe USB-UART will have the pins labelled, on the banana side connections from the edge of board: GND,RX,TX (remember RX/TX swap on your adaptor). Once plugged, open your device manager and note down the COM reference e.g. COM8
 - Download the files needed to run Linux in RAM under the same folder:
 [bpi-r3mini_ram_bl2.bin](https://drive.google.com/file/d/1nLJym1CVdXpXFwn3ZS-izop_TSz4zF3b/view?usp=drive_link)
 [bpi-r3mini_ram_fip.bin](https://drive.google.com/file/d/1mAB8fFNAHp1Q5rClDQiM1hhaDys68bE5/view?usp=drive_link)
 
+
+- So to recap:
+```
+C:\> dir c:\recovery
+bpi-r3mini_ram_bl2.bin
+bpi-r3mini_ram_fip.bin
+mtk_uartboot.exe
+```
+
+Assuming E: is the USB drive
+```
+C:> dir E:\
+mtk-bpi-r3mini-NAND-20231115-single-image.bin
+```
+
+
 ## Setting up the RAM environment
 
-- assuming you are in the correct folder run this command:
+- assuming you are in the correct folder (C:\recovery in my example) and the Banana usb-c is unplugged, run this command:
 ```
 ././mtk_uartboot.exe -s COM8 --aarch64 --payload bpi-r3mini_ram_bl2.bin --fip bpi-r3mini_ram_fip.bin
 ```
-the command will hang on a sort of handshake phase.
-- plug the usb-c. NOTE: Assuming your device has both NAND and eMMC unusable, the device will NOT power up (leave alone boot up) at this stage, but you should see some leds on the USB-UART. This is normal.
-- unplug briefly the TX pin on the UART side and plug it back immediately, you're expected to perform this within 200ms or about. There's no need to fully detach, just slide it out until it looses contact and push it back immediately. Essentially, the very moment the TX loses contact, the 3.3V are not sent any longer and the board powers up, so plug the TX back as soon as you can for normal serial operations to happen.
+the command will hang on a sort of handshake phase waiting for somethign to happen. Good.
+- plug in the usb-c to power on the Banana. NOTE: Assuming your device has both NAND and eMMC unusable, the device will NOT power up (leave alone boot up) at this stage. You should instead see some leds (if any) on the USB-UART. This is normal.
+- Look at the USB-UART, identify and unplug briefly the TX pin on the UART side and plug it back immediately, you're expected to perform this within 100-200ms. You can't unplug the USB-UART! You must act on the pins. There's no need to fully detach, just slide the TX out until it looses contact and push it back immediately. Essentially, the very moment the TX loses contact, the 3.3V are not sent any longer and the board powers up, so plug the TX back as soon as you can for the uartboot to complete the handshake and send Linux to the device.
 - if you did everything right it should show you an output similar to this
 ```
 mtk_uartboot - 0.1.1
@@ -69,7 +85,7 @@ Baudrate set to: 921600
 
 ```
 
-Now you should notice the TX led (assuming you have leds on your USB-UART) "fully on" or flickering very fast with occasional blinking of the RX led. This means you are sending data to the device RAM and a basic Linux will run from there once done. The upload process will complete in 10-15 seconds.
+When completed you should notice the TX led (assuming you have leds on your USB-UART at all) "fully on" or flickering very fast with occasional blinking of the RX led. This means you are sending data to the device RAM and a basic Linux will run from there once done. The upload process is expected to complete within 10-15 seconds.
 
 - Once the process completes it should return to the prompt e.g.
 ```
@@ -79,19 +95,18 @@ NOTICE:  Received FIP 0x24dd1e8 @ 0x4a000000 ...
 ==================================
 ```
 
-- At this point your COMx is released and you can connect via a whatever serial terminal at "COMx 115200 8N1 no-flow-control".
+- At this point your COMx is released and you can connect via a whatever serial terminal (TeraTerm, Putty, etc) at "COMx 115200 8N1 no-flow-control".
 Type enter and you should see:
-
 ```
 BPI-R3M>
 ```
 
-At this point the leftmost 4 lights on the board (red, green and 2x blue) are all and on the USB-UART (if you have leds at all) you should see only the power led lit. Now you are 1/2 way, your banana R3 mini runs Linux from RAM but it still doesn't have an bootable/unusable filesystem.
+At this point the leftmost 4 lights on the board (red, green and 2x blue) are all lit. On the USB-UART (if you have leds at all) you should see only the power led lit. Now you are 1/2 way, your banana R3 mini runs Linux from RAM but it still doesn't have an bootable/unusable filesystem.
 
 
 ## Installation on NAND
-Your boot switch is still set to eMMC.
-You have the file needed on the root of the FAT32 formatted USB pendrive which you should plug in now.
+Your boot switch is hopefully still set on eMMC.
+You have the only file needed on the root of the FAT32 formatted USB pendrive which you should plug in now.
 
 ```
 BPI-R3M> usb start

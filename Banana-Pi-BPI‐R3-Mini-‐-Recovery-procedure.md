@@ -129,5 +129,5 @@ reset
 - then unplug
 - move the boot switch to NAND
 - power on and let it boot
-- You might want to unplug and plug back the USB-UART to allow the booting, on the ver same COMx a menu will appear this means you have fully restore the NAND booting functionality of your device.
+- You might want to unplug and plug back the USB-UART to allow the booting, on the very same COMx a menu will appear, this means you have fully restore the NAND booting functionality of your device.
 - if you now need to install Tomato64 follow the [eMMC installation guide](Banana-Pi-BPI%E2%80%90R3-Mini).

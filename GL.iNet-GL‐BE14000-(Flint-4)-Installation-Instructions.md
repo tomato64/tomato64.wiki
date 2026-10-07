@@ -14,3 +14,8 @@ Downloads for this device can be found at https://tomato64.org/
 8. Navigate to 192.168.1.1 and you should be prompted for the Tomato64 username/password (root/admin)
 
 You can also flash directly from the OpenWrt upgrade page.
+
+<img width="768" height="768" alt="be14000_1" src="https://github.com/user-attachments/assets/4342e6f9-79cc-48f6-a95c-9eef5f629690" />
+<img width="768" height="768" alt="be14000_5" src="https://github.com/user-attachments/assets/e2780c0b-df9a-45da-9b6e-e15de0af0f4d" />
+
+

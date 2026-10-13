@@ -1,6 +1,6 @@
 # Netgear R7000: Installing Tomato64
 
-This page explains how to move a Netgear R7000 from FreshTomato to Tomato64, how to go back, and how to recover if something goes wrong.
+This page explains how to install Tomato64 on the Netgear R7000, how to go back, and how to recover if something goes wrong.
 
 > [!IMPORTANT]
 > Read the whole page before you start. Do every step with a **wired** connection to one of the router's LAN ports. Do not use WiFi.
@@ -32,7 +32,7 @@ You can go back to FreshTomato at any time. The rest of this page covers the det
 | A Netgear R7000 running **FreshTomato** | If it still runs Netgear's own firmware, install FreshTomato first (see the FreshTomato documentation). Let it boot once, then continue here. |
 | **Bridge build, `.trx`**: the file with `T64bridge` in its name | Used to install the bridge from FreshTomato, and to come back from Tomato64. |
 | **Bridge build, recovery `.chk`**: the file with `T64recovery` in its name | Only needed for emergency recovery with nmrpflash. Keep it anyway. |
-| **Tomato64 image**: `netgear-r7000.trx` | |
+| **Tomato64 image**: `netgear-r7000.trx` | For installing Tomato64|
 | A **stock FreshTomato** R7000 `.trx` | Only needed to return fully to FreshTomato. |
 | A PC with an Ethernet port | Windows, Linux or macOS |
 | An SSH/SCP client | Built into Windows 10/11, Linux and macOS. WinSCP also works if you set it to the **SCP** protocol. |
@@ -40,8 +40,6 @@ You can go back to FreshTomato at any time. The rest of this page covers the det
 | About 30 minutes | Most of it is waiting |
 
 ## Before you start: give your PC a static IP address
-
-During this procedure the router reboots several times, and its DHCP server isn't always ready when your PC asks for an address. Windows in particular then gives up for about 5 minutes. A fixed address on your PC avoids that wait.
 
 Set your PC's **wired** network adapter to:
 

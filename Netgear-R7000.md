@@ -36,8 +36,6 @@ Use a **wired** connection to a LAN port for every step.
    md5sum /tmp/*.bin
    ```
    Then copy them to your PC with `scp -O 'root@192.168.1.1:/tmp/*.bin' .` and check the checksums match.
-   > [!CAUTION]
-   > `board_data.bin` contains your serial number and factory WiFi passwords. Don't share it.
 4. **Install the migration build:** Administration → Upgrade, select the `.trx` with `T64migration` in its name, and make sure **"Erase all data in NVRAM" is not ticked**. Wait about 3 minutes.
 5. **Confirm the copy was made:** `cat /tmp/t64-migration.log` must show `factory board_data copied to 0x7E00000`. **If it doesn't, stop here and ask for help.**
 6. **Install Tomato64:** Administration → Upgrade, select `netgear-r7000.trx`. **Wait about 10 minutes and don't power off.** The router looks dead for several minutes while it writes the image and the bootloader checks it.

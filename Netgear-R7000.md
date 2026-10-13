@@ -1,6 +1,6 @@
 # Netgear R7000: Installing Tomato64
 
-This page explains how to install Tomato64 on the Netgear R7000, how to go back, and how to recover if something goes wrong.
+This page explains how to move a Netgear R7000 from FreshTomato to Tomato64, how to go back, and how to recover if something goes wrong.
 
 > [!IMPORTANT]
 > Read the whole page before you start. Do every step with a **wired** connection to one of the router's LAN ports. Do not use WiFi.
@@ -32,7 +32,7 @@ You can go back to FreshTomato at any time. The rest of this page covers the det
 | A Netgear R7000 running **FreshTomato** | If it still runs Netgear's own firmware, install FreshTomato first (see the FreshTomato documentation). Let it boot once, then continue here. |
 | **Bridge build, `.trx`**: the file with `T64bridge` in its name | Used to install the bridge from FreshTomato, and to come back from Tomato64. |
 | **Bridge build, recovery `.chk`**: the file with `T64recovery` in its name | Only needed for emergency recovery with nmrpflash. Keep it anyway. |
-| **Tomato64 image**: `netgear-r7000.trx` | For installing Tomato64|
+| **Tomato64 image**: `netgear-r7000.trx` | |
 | A **stock FreshTomato** R7000 `.trx` | Only needed to return fully to FreshTomato. |
 | A PC with an Ethernet port | Windows, Linux or macOS |
 | An SSH/SCP client | Built into Windows 10/11, Linux and macOS. WinSCP also works if you set it to the **SCP** protocol. |
@@ -40,6 +40,8 @@ You can go back to FreshTomato at any time. The rest of this page covers the det
 | About 30 minutes | Most of it is waiting |
 
 ## Before you start: give your PC a static IP address
+
+During this procedure the router reboots several times, and its DHCP server isn't always ready when your PC asks for an address. Windows in particular then gives up for about 5 minutes. A fixed address on your PC avoids that wait.
 
 Set your PC's **wired** network adapter to:
 
@@ -52,6 +54,48 @@ Set your PC's **wired** network adapter to:
 
 `192.168.1.200` is outside the router's default DHCP range (`192.168.1.2`–`192.168.1.50`), so it won't clash with other devices.
 
+<details>
+<summary>Windows</summary>
+
+**Settings → Network & internet → Ethernet → IP assignment → Edit → Manual**. Switch on **IPv4** and enter the values above.
+
+Or, in a command prompt run as administrator (replace `Ethernet` with your adapter's name from `ipconfig`):
+
+```bat
+netsh interface ipv4 set address name="Ethernet" static 192.168.1.200 255.255.255.0 192.168.1.1
+```
+
+To go back to automatic (DHCP) afterwards:
+
+```bat
+netsh interface ipv4 set address name="Ethernet" dhcp
+```
+
+</details>
+
+<details>
+<summary>Linux</summary>
+
+Add the address next to whatever the interface already has. It goes away at the next reboot. Replace `eth0` with your interface name from `ip link`:
+
+```sh
+sudo ip addr add 192.168.1.200/24 dev eth0
+```
+
+To remove it afterwards:
+
+```sh
+sudo ip addr del 192.168.1.200/24 dev eth0
+```
+
+</details>
+
+<details>
+<summary>macOS</summary>
+
+**System Settings → Network → Ethernet → Details → TCP/IP**. Set **Configure IPv4** to **Manually** and enter the values above.
+
+</details>
 
 > [!NOTE]
 > If your FreshTomato uses a different LAN address than `192.168.1.1`, use an address in *its* subnet for Steps 1 and 2. Switch to `192.168.1.200` before Step 3, because Tomato64 always starts at `192.168.1.1`.

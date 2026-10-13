@@ -25,12 +25,6 @@ Tomato64 is about 78 MB, so it does not fit in the 32 MB space. It has to be wri
 
 All R7000 files are at **https://tomato64.org/files/NETGEAR-R7000/**:
 
-| File | Where | Used for |
-|---|---|---|
-| `freshtomato-R7000-K26ARM-2026.4-T64migration-VPN-64K.trx` | [`migration/`](https://tomato64.org/files/NETGEAR-R7000/migration/) | The migration build: install it from FreshTomato or Tomato64 |
-| `freshtomato-R7000-T64recovery-K26ARM-2026.4-T64migration-initial-64K.chk` | [`migration/`](https://tomato64.org/files/NETGEAR-R7000/migration/) | Emergency recovery with nmrpflash |
-| `tomato64-netgear-r7000.trx` | the newest dated folder | Tomato64 |
-
 To go back to stock FreshTomato you'll also need a FreshTomato R7000 `.trx` from [freshtomato.org](https://freshtomato.org/downloads/), and for emergency recovery, [nmrpflash](https://github.com/jclehner/nmrpflash).
 
 ## Installing Tomato64

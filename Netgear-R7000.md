@@ -35,7 +35,7 @@ Use a **wired** connection to a LAN port for every step.
    ```
    Then copy it to your PC with `scp -O root@192.168.1.1:/tmp/board_data.bin .` and check the checksum matches.
 4. **Install the migration build:** Administration → Upgrade, select the `.trx` with `T64migration` in its name. Wait about 3 minutes.
-5. **Confirm the copy was made:** `cat /tmp/t64-migration.log` must show `factory board_data copied to 0x7E00000`. **If it doesn't, stop here and ask for help.**
+5. **Confirm the copy is in place:** `cat /tmp/t64-migration.log` must show `board_data copy at 0x7E00000: OK`. On the first install it is preceded by `factory board_data copied to 0x7E00000`. **If the OK line is missing, stop here and ask for help.**
 6. **Install Tomato64:** Administration → Upgrade, select `netgear-r7000.trx`. **Wait about 10 minutes and don't power off.** The router looks dead for several minutes while it writes the image and the bootloader checks it.
 7. **Log in** at `http://192.168.1.1` (`root` / `admin`). Tomato64 starts with factory defaults and uses the same LAN, WAN and WiFi MAC addresses as FreshTomato.
 8. **Switch your PC back** to automatic (DHCP) addressing.
@@ -46,7 +46,7 @@ Always go **through the migration build**. Don't flash stock FreshTomato directl
 
 1. Give your PC the static address again (`192.168.1.200/24`).
 2. **Tomato64 → migration build:** Administration → Upgrade, select the `T64migration` `.trx`. This wipes Tomato64's settings.
-3. **Confirm the restore:** over SSH, `cat /tmp/t64-migration.log` should show `board_data restored to 0x2200000 from the copy at 0x7E00000`.
+3. **Confirm the restore:** over SSH, `cat /tmp/t64-migration.log` should show `board_data restored to 0x2200000 from the copy at 0x7E00000` and `board_data copy at 0x7E00000: OK`.
 4. **Migration build → stock FreshTomato:** Administration → Upgrade, select a stock FreshTomato R7000 `.trx`.
 5. Switch your PC back to DHCP.
 

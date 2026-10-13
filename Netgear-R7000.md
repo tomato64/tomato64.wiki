@@ -1,13 +1,7 @@
 # Netgear R7000: Installing Tomato64
 
 > [!WARNING]
-> **Disclaimer.** The R7000 is the riskiest of the Tomato64 targets to install. The procedure has been tested and is designed to be safe and reversible, but it is not risk free. You follow it at your own risk.
->
-> - It overwrites the area where your router's factory data (MAC addresses, WiFi calibration) normally lives. The migration build keeps a copy, but **your own backup from step 3 is the only copy that isn't on the router itself**.
-> - A power cut or a failing flash chip during an upgrade can leave the router unbootable. The bootloader is never modified, so nmrpflash recovery normally still works, but that isn't guaranteed.
-> - Without a backup, a lost or damaged board_data block **cannot be re-created**: the original MAC addresses and per-unit WiFi calibration would be gone for good.
->
-> If you aren't comfortable with that, stay on FreshTomato.
+> **Disclaimer.** The procedure has been tested and is designed to be safe and reversible, but it is not risk free. You follow it at your own risk.
 
 ## Why the R7000 needs a special procedure
 

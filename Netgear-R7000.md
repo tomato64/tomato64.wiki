@@ -1,7 +1,13 @@
 # Netgear R7000: Installing Tomato64
 
 > [!WARNING]
-> **Disclaimer.** The procedure has been tested and is designed to be safe and reversible, but it is not risk free. You follow it at your own risk.
+> **Disclaimer.** The R7000 is the riskiest of the Tomato64 targets to install. The procedure has been tested and is designed to be safe and reversible, but it is not risk free. You follow it at your own risk.
+>
+> - It overwrites the area where your router's factory data (MAC addresses, WiFi calibration) normally lives. The migration build keeps a copy, but **your own backup from step 3 is the only copy that isn't on the router itself**.
+> - A power cut or a failing flash chip during an upgrade can leave the router unbootable. The bootloader is never modified, so nmrpflash recovery normally still works, but that isn't guaranteed.
+> - Without a backup, a lost or damaged board_data block **cannot be re-created**: the original MAC addresses and per-unit WiFi calibration would be gone for good.
+>
+> If you aren't comfortable with that, stay on FreshTomato.
 
 ## Why the R7000 needs a special procedure
 
@@ -36,6 +42,8 @@ Use a **wired** connection to a LAN port for every step.
    md5sum /tmp/*.bin
    ```
    Then copy them to your PC with `scp -O 'root@192.168.1.1:/tmp/*.bin' .` and check the checksums match.
+   > [!CAUTION]
+   > `board_data.bin` contains your serial number and factory WiFi passwords. Don't share it.
 4. **Install the migration build:** Administration → Upgrade, select the `.trx` with `T64migration` in its name, and make sure **"Erase all data in NVRAM" is not ticked**. Wait about 3 minutes.
 5. **Confirm the copy was made:** `cat /tmp/t64-migration.log` must show `factory board_data copied to 0x7E00000`. **If it doesn't, stop here and ask for help.**
 6. **Install Tomato64:** Administration → Upgrade, select `netgear-r7000.trx`. **Wait about 10 minutes and don't power off.** The router looks dead for several minutes while it writes the image and the bootloader checks it.

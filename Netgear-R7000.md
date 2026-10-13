@@ -11,7 +11,7 @@ The R7000's flash chip is 128 MB. Netgear's bootloader (CFE) only gives the firm
 - the WiFi radio calibration values
 - the board ID and serial number
 
-The bootloader reads board_data on every boot. **There is no other copy of it, and it cannot be re-created**.
+The bootloader reads board_data on every boot. **There is no other copy of it, and it cannot be re-created**, so you'll back it up before changing anything.
 
 Tomato64 is about 78 MB, so it does not fit in the 32 MB space. It has to be written right over the board_data location. To do that safely, you first install a **migration build** of FreshTomato. It:
 
@@ -27,15 +27,13 @@ Use a **wired** connection to a LAN port for every step.
 
 1. **Factory reset FreshTomato:** Administration → Configuration → *Restore default router settings*. The router comes back at `192.168.1.1`.
 2. **Give your PC a static address:** `192.168.1.200/24`, gateway `192.168.1.1`. The router reboots several times, and a fixed address avoids waiting for DHCP each time.
-3. **Back up the factory data** over SSH (`root` / `admin`), and keep the files safe, off the router:
+3. **Back up board_data** over SSH (`root` / `admin`), and keep the file safe, off the router:
    ```sh
-   for p in boot nvram board_data; do
-     n=$(grep "\"$p\"" /proc/mtd | cut -d: -f1)
-     dd if=/dev/${n}ro of=/tmp/$p.bin bs=128k
-   done
-   md5sum /tmp/*.bin
+   n=$(grep '"board_data"' /proc/mtd | cut -d: -f1)
+   dd if=/dev/${n}ro of=/tmp/board_data.bin bs=128k
+   md5sum /tmp/board_data.bin
    ```
-   Then copy them to your PC with `scp -O 'root@192.168.1.1:/tmp/*.bin' .` and check the checksums match.
+   Then copy it to your PC with `scp -O root@192.168.1.1:/tmp/board_data.bin .` and check the checksum matches.
 4. **Install the migration build:** Administration → Upgrade, select the `.trx` with `T64migration` in its name. Wait about 3 minutes.
 5. **Confirm the copy was made:** `cat /tmp/t64-migration.log` must show `factory board_data copied to 0x7E00000`. **If it doesn't, stop here and ask for help.**
 6. **Install Tomato64:** Administration → Upgrade, select `netgear-r7000.trx`. **Wait about 10 minutes and don't power off.** The router looks dead for several minutes while it writes the image and the bootloader checks it.

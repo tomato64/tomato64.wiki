@@ -17,7 +17,7 @@ Tomato64 is about 78 MB, so it does not fit in the 32 MB space. It has to be wri
 
 - makes a copy of board_data at the end of the flash, where Tomato64 will never write
 - lets the web upgrade page write an image as large as Tomato64
-- keeps NVRAM erases safe: it rebuilds the MAC addresses and calibration afterwards, and only refuses an erase if no copy of board_data exists (the erase-after-upgrade option is disabled, because Tomato64 can't rebuild them itself)
+- makes erasing NVRAM safe: after an erase, it restores the MAC addresses and WiFi calibration from its copy of board_data
 - sets a bootloader option (`bypass_board_id`) so that Netgear's recovery tool keeps working
 - puts board_data back in its original place when you return from Tomato64
 

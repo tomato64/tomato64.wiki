@@ -21,6 +21,18 @@ Tomato64 is about 78 MB, so it does not fit in the 32 MB space. It has to be wri
 - sets a bootloader option (`bypass_board_id`) so that Netgear's recovery tool keeps working
 - puts board_data back in its original place when you return from Tomato64
 
+## Downloads
+
+All R7000 files are at **https://tomato64.org/files/NETGEAR-R7000/**:
+
+| File | Where | Used for |
+|---|---|---|
+| `freshtomato-R7000-K26ARM-2026.4-T64migration-VPN-64K.trx` | [`migration/`](https://tomato64.org/files/NETGEAR-R7000/migration/) | The migration build: install it from FreshTomato or Tomato64 |
+| `freshtomato-R7000-T64recovery-K26ARM-2026.4-T64migration-initial-64K.chk` | [`migration/`](https://tomato64.org/files/NETGEAR-R7000/migration/) | Emergency recovery with nmrpflash |
+| `tomato64-netgear-r7000.trx` | the newest dated folder | Tomato64 |
+
+To go back to stock FreshTomato you'll also need a FreshTomato R7000 `.trx` from [freshtomato.org](https://freshtomato.org/downloads/), and for emergency recovery, [nmrpflash](https://github.com/jclehner/nmrpflash).
+
 ## Installing Tomato64
 
 Use a **wired** connection to a LAN port for every step.
@@ -45,7 +57,7 @@ Use a **wired** connection to a LAN port for every step.
    board_data backed up: 0x2200000 -> 0x7E00000
    ```
    **If either status line says `NOT VALID`, stop here and ask for help.**
-6. **Install Tomato64:** Administration → Upgrade, select `netgear-r7000.trx`. **Wait about 10 minutes and don't power off.** The router looks dead for several minutes while it writes the image and the bootloader checks it.
+6. **Install Tomato64:** Administration → Upgrade, select `tomato64-netgear-r7000.trx`. **Wait about 10 minutes and don't power off.** The router looks dead for several minutes while it writes the image and the bootloader checks it.
 7. **Log in** at `http://192.168.1.1` (`root` / `admin`). Tomato64 starts with factory defaults and uses the same LAN, WAN and WiFi MAC addresses as FreshTomato.
 8. **Switch your PC back** to automatic (DHCP) addressing.
 

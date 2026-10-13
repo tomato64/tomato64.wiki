@@ -55,15 +55,16 @@ Always go **through the migration build**. Don't flash stock FreshTomato directl
 
 1. Give your PC the static address again (`192.168.1.200/24`).
 2. **Tomato64 → migration build:** Administration → Upgrade, select the `T64migration` `.trx`. This wipes Tomato64's settings.
-3. **Confirm the restore:** over SSH, `cat /tmp/t64-migration.log` should show:
-   ```
-   board_data restored: 0x7E00000 -> 0x2200000
-   ```
-   followed by both of these lines:
+3. **Confirm the restore:** `cat /tmp/t64-migration.log` must include both of these lines:
    ```
    board_data at 0x2200000: OK
    board_data copy at 0x7E00000: OK
    ```
+   You'll also see this line just above them:
+   ```
+   board_data restored: 0x7E00000 -> 0x2200000
+   ```
+   **If either status line says `NOT VALID`, stop here and ask for help.**
 4. **Migration build → stock FreshTomato:** Administration → Upgrade, select a stock FreshTomato R7000 `.trx`.
 5. Switch your PC back to DHCP.
 

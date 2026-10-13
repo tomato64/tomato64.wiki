@@ -17,18 +17,20 @@ Welcome to the tomato64 wiki!
   * **GL.iNet GL-MT3600BE (Beryl 7)**
     * [Installation Instructions](https://github.com/tomato64/tomato64/wiki/GL.iNet-GL%E2%80%90MT3600BE-(Beryl-7)-Installation-Instructions)
   * **Banana Pi BPI-R3**
-      * [Installation](https://github.com/tomato64/tomato64/wiki/Banana-Pi-BPI%E2%80%90R3)
+      * [Installation Instructions](https://github.com/tomato64/tomato64/wiki/Banana-Pi-BPI%E2%80%90R3)
       * [Move install to nvme](https://github.com/tomato64/tomato64/wiki/BPI%E2%80%90R3-%E2%80%90-Move-root-filesystem-to-nvme-storage)
   * **Banana Pi BPI-R3 Mini**
       * [Install to emmc](Banana-Pi-BPI%E2%80%90R3-Mini)
       * [Modifying the Fan Curve](Modifying-the-Fan-Curve)
       * [NAND recovery procedure](Banana-Pi-BPI%E2%80%90R3-Mini-%E2%80%90-Recovery-procedure)
   * **Friendly Elec NanoPi R5S**
-      * [Installation](https://github.com/tomato64/tomato64/wiki/NanoPi-R5S)
+      * [Installation Instructions](https://github.com/tomato64/tomato64/wiki/NanoPi-R5S)
   * **Friendly Elec NanoPi R6S**
-      * [Installation](https://github.com/tomato64/tomato64/wiki/NanoPi-R6S)
+      * [Installation Instructions](https://github.com/tomato64/tomato64/wiki/NanoPi-R6S)
   * **Friendly Elec NanoPi R76S**
-      * [Installation](https://github.com/tomato64/tomato64/wiki/NanoPi-R76S)
+      * [Installation Instructions](https://github.com/tomato64/tomato64/wiki/NanoPi-R76S)
+  * **Netgear R7000**
+      * [Installation Instructions](https://github.com/tomato64/tomato64/wiki/Netgear-R7000-Installation-Instructions)
 
 
 * [Upgrade](Upgrade)

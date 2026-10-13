@@ -60,7 +60,7 @@ Always go **through the migration build**. Don't flash stock FreshTomato directl
    board_data at 0x2200000: OK
    board_data copy at 0x7E00000: OK
    ```
-   You'll also see this line just above them:
+   On the first install you'll also see this line just above them:
    ```
    board_data restored: 0x7E00000 -> 0x2200000
    ```

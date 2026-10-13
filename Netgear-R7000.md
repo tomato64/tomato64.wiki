@@ -54,48 +54,6 @@ Set your PC's **wired** network adapter to:
 
 `192.168.1.200` is outside the router's default DHCP range (`192.168.1.2`–`192.168.1.50`), so it won't clash with other devices.
 
-<details>
-<summary>Windows</summary>
-
-**Settings → Network & internet → Ethernet → IP assignment → Edit → Manual**. Switch on **IPv4** and enter the values above.
-
-Or, in a command prompt run as administrator (replace `Ethernet` with your adapter's name from `ipconfig`):
-
-```bat
-netsh interface ipv4 set address name="Ethernet" static 192.168.1.200 255.255.255.0 192.168.1.1
-```
-
-To go back to automatic (DHCP) afterwards:
-
-```bat
-netsh interface ipv4 set address name="Ethernet" dhcp
-```
-
-</details>
-
-<details>
-<summary>Linux</summary>
-
-Add the address next to whatever the interface already has. It goes away at the next reboot. Replace `eth0` with your interface name from `ip link`:
-
-```sh
-sudo ip addr add 192.168.1.200/24 dev eth0
-```
-
-To remove it afterwards:
-
-```sh
-sudo ip addr del 192.168.1.200/24 dev eth0
-```
-
-</details>
-
-<details>
-<summary>macOS</summary>
-
-**System Settings → Network → Ethernet → Details → TCP/IP**. Set **Configure IPv4** to **Manually** and enter the values above.
-
-</details>
 
 > [!NOTE]
 > If your FreshTomato uses a different LAN address than `192.168.1.1`, use an address in *its* subnet for Steps 1 and 2. Switch to `192.168.1.200` before Step 3, because Tomato64 always starts at `192.168.1.1`.

@@ -21,7 +21,7 @@ Tomato64 brings Tomato firmware to modern x86_64 and ARM64 hardware.
 
 <br>
 
-### 📡 Wireless Routers
+### 📡 Routers & ARM boards
 
 | Device | Guides |
 |---|---|

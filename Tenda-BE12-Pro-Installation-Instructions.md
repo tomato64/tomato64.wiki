@@ -42,3 +42,5 @@ These steps are from the OpenWrt wiki.
 2. Configure your computer ethernet interface with a static IP address of 192.168.1.2 (subnet mask 255.255.255.0).
 3. On your computer web browser, go to http://192.168.1.1 to reach the web recovery, then upload and flash the stock Tenda firmware.
 4. Set your computer back to getting its IP address automatically (DHCP).
+<img width="800" height="800" alt="Tenda_BE12_Pro" src="https://github.com/user-attachments/assets/8b9a99cc-e48c-44fd-882c-f9f657935bc7" />
+

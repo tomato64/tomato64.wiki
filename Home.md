@@ -35,7 +35,7 @@ Tomato64 brings Tomato firmware to modern x86_64 and ARM64 hardware.
 |**GL.iNet**|GL-MT6000 (Flint 2)|4x2GHz|1GB|2x2.5 + 4x1Gbps||[Install from OEM recovery web interface](https://github.com/tomato64/tomato64/wiki/GL.iNet-GL%E2%80%90MT6000-(Flint-2)-Installation-Instructions)|
 |**GL.iNet**|GL-MT3600BE (Beryl 7)|||||[Installation instructions](https://github.com/tomato64/tomato64/wiki/GL.iNet-GL%E2%80%90MT3600BE-(Beryl-7)-Installation-Instructions)|
 |**Netgear**|R7000|2x1GHz|256MB|5x1Gbps||[Installation instructions](https://github.com/tomato64/tomato64/wiki/Netgear-R7000-Installation-Instructions)|
-|**Tenda**|BE12 Pro|||||[Installation instructions](https://github.com/tomato64/tomato64/wiki/Tenda-BE12-Pro-Installation-Instructions)|
+|**Tenda**|BE12 Pro|4x2GHz|512MB|2x2.5GBps + 3x1Gbps||[Installation instructions](https://github.com/tomato64/tomato64/wiki/Tenda-BE12-Pro-Installation-Instructions)|
 
 ---
 

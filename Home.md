@@ -31,7 +31,7 @@ Tomato64 brings Tomato firmware to modern x86_64 and ARM64 hardware.
 |**FriendlyElec**|NanoPi R5S||1/2/3/4GB|2x2.5Gbps + 1x1Gbps||[Installation instructions](https://github.com/tomato64/tomato64/wiki/NanoPi-R5S)|
 |**FriendlyElec**|NanoPi R6S||4/8GB|2x2.5Gbps + 1x1Gbps||[Installation instructions](https://github.com/tomato64/tomato64/wiki/NanoPi-R6S)|
 |**FriendlyElec**|NanoPi R76S||2/3/4/8/16GB|2x2.5Gbps||[Installation instructions](https://github.com/tomato64/tomato64/wiki/NanoPi-R76S)|
-|**GL.iNet**|GL-BE14000 (Flint 4)|||||[Install from OEM recovery web interface](https://github.com/tomato64/tomato64/wiki/GL.iNet-GL%E2%80%90BE14000-(Flint-4)-Installation-Instructions)|
+|**GL.iNet**|GL-BE14000 (Flint 4)|4x1.8GHz|2GB|1x10Gbps + 1x10Gps SFP+ + 4x2.5Gbps + 4x1Gbps||[Install from OEM recovery web interface](https://github.com/tomato64/tomato64/wiki/GL.iNet-GL%E2%80%90BE14000-(Flint-4)-Installation-Instructions)|
 |**GL.iNet**|GL-MT6000 (Flint 2)|4x2GHz|1GB|2x2.5 + 4x1Gbps||[Install from OEM recovery web interface](https://github.com/tomato64/tomato64/wiki/GL.iNet-GL%E2%80%90MT6000-(Flint-2)-Installation-Instructions)|
 |**GL.iNet**|GL-MT3600BE (Beryl 7)|||||[Installation instructions](https://github.com/tomato64/tomato64/wiki/GL.iNet-GL%E2%80%90MT3600BE-(Beryl-7)-Installation-Instructions)|
 |**Netgear**|R7000|2x1GHz|256MB|5x1Gbps||[Installation instructions](https://github.com/tomato64/tomato64/wiki/Netgear-R7000-Installation-Instructions)|

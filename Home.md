@@ -37,12 +37,11 @@ Tomato64 brings Tomato firmware to modern x86_64 and ARM64 hardware.
 |**Netgear**|R7000|2x1GHz|0.25GB|🔵🔵🔵🔵🔵||[Installation instructions](https://github.com/tomato64/tomato64/wiki/Netgear-R7000-Installation-Instructions)|
 |**Tenda**|BE12 Pro|4x2GHz|0.5GB|🔴🔴🔵🔵🔵||[Installation instructions](https://github.com/tomato64/tomato64/wiki/Tenda-BE12-Pro-Installation-Instructions)|
 
-⚪ 10Gbps RJ45<br>
-⚫ 10Gbps SFP+<br>
-🔴 2.5Gbps RJ45<br>
-🟣 2.5Gbps SFP+<br>
-🔵 1Gbps RJ45<br>
-🟠 1Gbps SFP+<br>
+| RJ45 | SFP+ |
+|---|---|
+| ⚪ 10Gbps | ⚫ 10Gbps |
+| 🔴 2.5Gbps | 🟣 2.5Gbps |
+| 🔵 1Gbps | 🟠 1Gbps |
 ---
 
 ## 🛠️ Using Tomato64

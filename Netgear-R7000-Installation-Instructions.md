@@ -39,7 +39,7 @@ Use a **wired** connection to a LAN port for every step.
    dd if=/dev/${n}ro of=/tmp/board_data.bin bs=128k
    md5sum /tmp/board_data.bin
    ```
-   Then copy it to your PC with `scp -O root@192.168.1.1:/tmp/board_data.bin .` and check the checksum matches.
+   Then copy it to your PC with `scp -O root@192.168.1.1:/tmp/board_data.bin ~/Downloads/ .` and check the checksum matches.
 4. **Install the migration build:** Administration → Upgrade, select the `.trx` with `T64migration` in its name. Wait about 3 minutes.
 5. **Confirm board_data is safe:** `cat /tmp/t64-migration.log` must include both of these lines:
    ```

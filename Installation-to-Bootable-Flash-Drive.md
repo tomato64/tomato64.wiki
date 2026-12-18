@@ -4,7 +4,7 @@ Perhaps the easiest way to try out Tomato64 is to put it on a bootable flash dri
 2. Windows users can use the free [Rufus](https://rufus.ie/en/) utility to create a bootable USB using the image file.
     * Linux users can use the **dd** commaned
 3. Plug it in your computer and boot from the bootable USB you just created.
-    * Tomato64 uses the uefi boot method, and you will probably need to disable secure boot if it's enabled.  
+    * Use the **uefi** image for machines that boot with UEFI (you will probably need to disable Secure Boot if it's enabled), or the **bios** image for machines that only support legacy BIOS boot.  
 
 Running from the flash drive is persistent, meaning that your configuration will be saved between reboots.  
 

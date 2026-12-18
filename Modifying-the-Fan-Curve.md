@@ -1,3 +1,6 @@
+> [!NOTE]
+> The fan curve can now be changed in the web interface under **Administration → Fans**, and the changes are kept across reboots. See https://tomato64.org/wiki/admin-fans. The manual method below still works.
+
 It's possible to adjust the fan speed curve on the BPI-R3 Mini by adjusting the few "trip points".  
 The device for the most part stays pretty cool, enough that the fan hasn't turned on that I ever noticed.  
 Even when it does cross the first trip point the speed of the fan is inaudible. These are the current trip points.

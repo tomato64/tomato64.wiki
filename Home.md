@@ -46,10 +46,12 @@ Tomato64 brings Tomato firmware to modern x86_64 and ARM64 hardware.
 
 ## 🛠️ Using Tomato64
 
+📖 Every page of the web interface is documented on the **[Tomato64 wiki](https://tomato64.org/wiki/)** (the **Wiki** link at the top of each page in the web interface opens the matching page).
+
 - 🔄 [Upgrade](Upgrade)
 - 📶 [Set up Wi-Fi (access point with Tomato64 & Proxmox)](Setup-a-Wireless-Access-Point-using-Tomato64-&-Proxmox)
 - ♻️ [Factory reset](https://github.com/tomato64/tomato64/wiki/Factory-Reset)
-- 🐳 [Docker](https://github.com/tomato64/tomato64/wiki/Docker)
+- 🐳 [Docker](https://tomato64.org/wiki/docker-stacks) (on the Tomato64 wiki)
 - 🔒 [Root filesystem: read/write or read-only](https://github.com/tomato64/tomato64/wiki/root-filesystem-read-write-or-read%E2%80%90only)
 - 🏷️ [Change network interface names](https://github.com/tomato64/tomato64/wiki/Changing-the-network-interface-names)
 

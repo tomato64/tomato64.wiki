@@ -1,4 +1,5 @@
-###  Warning - Installation from the ISO on Ventoy is not supported.
+> [!NOTE]
+> The ISO can also be booted from a [Ventoy](https://www.ventoy.net/) USB stick.
 
 ### Installing:
 You now can install Tomato64 using the live cd image. 

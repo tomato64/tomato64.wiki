@@ -1,3 +1,8 @@
+> [!WARNING]
+> **This page is deprecated.** Tomato64 now manages Docker from the web interface (**Docker** menu: Stacks, Containers, Access, Images, Apps, Settings), and the manual steps below are no longer needed. See the current documentation on the Tomato64 wiki: **https://tomato64.org/wiki/docker-stacks**
+
+## Old instructions (deprecated)
+
 While there isn't any GUI integration for Docker yet, it is available via command line.
 The following recipes guide you though the installation/configuration/removal of Docker and its containers. 
 

@@ -19,7 +19,7 @@ The USB-C power port also has a built-in serial chip. If you computer has USB-C 
 The uart serial pins aren't labeled, but [this](https://wiki.fw-web.de/doku.php?id=en:bpi-r3mini:start#debug-uart) explains their layout.  
 
 ## Installation
-* For the initial installation grab the relevant files from [here.](https://tomato64.org/files/BPI-R3-MINI/). You'll specifically need these 4:
+* For the initial installation grab the relevant files from [here.](https://tomato64.org/files/bananapi/r3-mini/). You'll specifically need these 4:
    * t**omato64-bpi-r3-mini-emmc-preloader.bin**
    * **tomato64-*-bpi-r3-mini.img.gz** --> the * identified the whatever release you are installing e.g. 2026.2
    * **EthMD32.DSP.bin**

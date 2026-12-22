@@ -23,7 +23,7 @@ Tomato64 is about 78 MB, so it does not fit in the 32 MB space. It has to be wri
 
 ## Downloads
 
-All R7000 files are at **https://tomato64.org/files/NETGEAR-R7000/**:
+All R7000 files are at **https://tomato64.org/files/netgear/r7000/**:
 
 To go back to stock FreshTomato you'll also need a FreshTomato R7000 `.trx` from [freshtomato.org](https://freshtomato.org/downloads/), and for emergency recovery, [nmrpflash](https://github.com/jclehner/nmrpflash).
 

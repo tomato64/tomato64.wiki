@@ -11,7 +11,7 @@
 # Installation
 
 ## Install to SD Card
-* Grab the Tomato64 NanoPi R5S firmware image [here](https://tomato64.org/files/NANOPI-R5S/).
+* Grab the Tomato64 NanoPi R5S firmware image [here](https://tomato64.org/files/nanopi/r5s/).
 * Download the sysupgrade image and flash it to your SD Card.
   * [balenaEtcher](https://etcher.balena.io/) is a good open source option to image SD Cards.
 * Insert the SD Card in the NanoPi R5S and plug in power.
@@ -23,11 +23,11 @@ Installing to eMMC requires booting from SD Card first, then flashing the image 
 The same image works for both eMMC and SD Card
 
 ### Steps
-* Tomato64 NanoPi R5S firmware image is available [here](https://tomato64.org/files/NANOPI-R5S/).
+* Tomato64 NanoPi R5S firmware image is available [here](https://tomato64.org/files/nanopi/r5s/).
 * Follow the step above to install to SD Card
 * Once you've booted into Tomato64 from the SD Card, transfer the sysupgrade image to the device.
   You can:
-  * Use `wget` to download the firmware from the project web page [here](https://tomato64.org/files/R5S/).
+  * Use `wget` to download the firmware from the project web page [here](https://tomato64.org/files/nanopi/r5s/).
   * Or use `scp` to transfer the firmware from another computer.
   * Or put the firmware onto a USB drive, plug it into the NanoPi R5S, and mount it.
 * Once the sysupgrade image is on the device (e.g., in `/tmp`), run the following command:

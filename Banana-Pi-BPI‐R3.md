@@ -8,7 +8,7 @@
 
 # Installation
 ## Install to SD Card
-* Grab the Tomato64 BPI-R3 sdcard firmware image [here](https://tomato64.org/files/BPI-R3/).
+* Grab the Tomato64 BPI-R3 sdcard firmware image [here](https://tomato64.org/files/bananapi/r3/).
 * Download the SDCARD image and flash it to you SD Card.
   * [balenaEtcher](https://etcher.balena.io/) is a good open source option to image SD Cards.
 * Insert the SD Card in the BPI-R3, set all dip switches to their high position (A=1 B=1 C=1 D=1), and plug in power.
@@ -31,7 +31,7 @@ or if you have serial console connected you can select install options from the 
 (B=0) means to set the dip switch or its 'down position, angled toward the board.
 
 ### Steps
-* Tomato64 BPI-R3 eMMC firmware images are available [here](https://tomato64.org/files/BPI-R3/)
+* Tomato64 BPI-R3 eMMC firmware images are available [here](https://tomato64.org/files/bananapi/r3/)
 * Download the OpenWrt BPI-R3 sdcard image from the [OpenWrt Firmware Selector](https://firmware-selector.openwrt.org/)
 * Flash the image to an SD Card and boot with all dip switches in their high position (A=1 B=1 C=1 D=1).
   * [balenaEtcher](https://etcher.balena.io/) is a good Open Source option to image SD Cards.
@@ -46,7 +46,7 @@ or if you have serial console connected you can select install options from the 
    * alternatively you can select the bootloader option to install to eMMC.
 * After installing OpenWrt to eMMC boot again into OpenWrt on Nand (leave the dip switches where they are).
 * Transfer the BPI-R3 eMMC to /tmp.  You can...
-   * wget the firmware from the project web page [here](https://tomato64.org/files/BPI-R3/).
+   * wget the firmware from the project web page [here](https://tomato64.org/files/bananapi/r3/).
    * or scp the firmware from another computer.
    * or put firmware onto a USB drive and plug into the BPI-R3 and mount (requires installing USB packages and the correct filesystem).
 *  Run the following command.
